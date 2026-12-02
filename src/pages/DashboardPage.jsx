@@ -69,15 +69,15 @@ const getLastUpdateDate = () => {
   const month = parseInt(parts.month, 10);
   const year = parseInt(parts.year, 10);
 
-  if (currentHour >= 18) {
-    return `${day} ${MONTHS_SHORT[month - 1]} ${year} - 18:00 (UTC-3)`;
+  if (currentHour >= 19) {
+    return `${day} ${MONTHS_SHORT[month - 1]} ${year} - 19:00 (UTC-3)`;
   }
 
   const yesterday = new Date(Date.UTC(year, month - 1, day - 1));
   const yDay = yesterday.getUTCDate();
   const yMonth = yesterday.getUTCMonth();
   const yYear = yesterday.getUTCFullYear();
-  return `${yDay} ${MONTHS_SHORT[yMonth]} ${yYear} - 18:00 (UTC-3)`;
+  return `${yDay} ${MONTHS_SHORT[yMonth]} ${yYear} - 19:00 (UTC-3)`;
 };
 
 const getLastUpdateIsoLabel = () => {
@@ -101,7 +101,7 @@ const getLastUpdateIsoLabel = () => {
   const month = parseInt(parts.month, 10);
   const year = parseInt(parts.year, 10);
 
-  if (currentHour >= 18) {
+  if (currentHour >= 19) {
     return `${day} ${MONTHS_SHORT[month - 1]}`;
   }
 

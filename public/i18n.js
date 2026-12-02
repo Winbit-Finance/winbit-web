@@ -102,7 +102,7 @@ const translations = {
       'Estructura diseñada para permitir flexibilidad y acceso permanente al capital.',
     invTitle2: 'Acceso y monitoreo',
     invDesc2:
-      'Cada inversor dispone de una aplicación personal con actualización diaria del saldo al cierre del mercado de futuros norteamericano (18:00 UTC-3). El capital administrado se visualiza en USD y la información refleja el resultado consolidado de la operatoria diaria.',
+      'Cada inversor dispone de una aplicación personal con actualización diaria del saldo al cierre del mercado de futuros norteamericano (19:00 UTC-3). El capital administrado se visualiza en USD y la información refleja el resultado consolidado de la operatoria diaria.',
     invTitle3: 'Liquidez y retiros',
     invDesc3:
       'Los ingresos y retiros pueden solicitarse sin restricciones contractuales de permanencia. Las solicitudes se procesan habitualmente dentro de las 24 horas hábiles, con confirmación documental de la operación.',
@@ -123,7 +123,7 @@ const translations = {
       'Los depósitos y retiros se acreditan con comprobantes por correo electrónico y respaldo documental formal, garantizando la trazabilidad completa de cada movimiento.',
     transTitle4: 'Acceso histórico y trazabilidad',
     transDesc4:
-      'La aplicación actualiza el saldo diariamente al cierre del mercado (18:00 UTC-3) y permite consultar el historial completo de movimientos de la cuenta.',
+      'La aplicación actualiza el saldo diariamente al cierre del mercado (19:00 UTC-3) y permite consultar el historial completo de movimientos de la cuenta.',
     footerName: 'Winbit – Gestión Activa en USD',
     footerCopy: '© 2026 Winbit. Todos los derechos reservados.',
 
@@ -268,7 +268,7 @@ const translations = {
     inversionSubtitle: 'A structure designed to allow flexibility and permanent access to capital.',
     invTitle2: 'Access and monitoring',
     invDesc2:
-      'Each investor has a personal app with daily balance updates at the close of the North American futures market (18:00 UTC-3). Managed capital is shown in USD and the information reflects the consolidated result of daily trading.',
+      'Each investor has a personal app with daily balance updates at the close of the North American futures market (19:00 UTC-3). Managed capital is shown in USD and the information reflects the consolidated result of daily trading.',
     invTitle3: 'Liquidity and withdrawals',
     invDesc3:
       'Deposits and withdrawals can be requested with no contractual holding restrictions. Requests are usually processed within 24 business hours, with documentary confirmation of the transaction.',
@@ -289,7 +289,7 @@ const translations = {
       'Deposits and withdrawals are credited with email receipts and formal documentary support, ensuring full traceability of every movement.',
     transTitle4: 'Historical access and traceability',
     transDesc4:
-      'The app updates the balance daily at market close (18:00 UTC-3) and lets you review the complete account movement history.',
+      'The app updates the balance daily at market close (19:00 UTC-3) and lets you review the complete account movement history.',
     footerName: 'Winbit – Active Management in USD',
     footerCopy: '© 2026 Winbit. All rights reserved.',
 
