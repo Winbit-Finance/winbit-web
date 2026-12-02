@@ -17,7 +17,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=27" />
+    <link rel="stylesheet" href="styles.css?v=28" />
   </head>
 
   <body>
@@ -123,115 +123,52 @@
       <!-- Section 2: Proceso -->
       <section class="section section-cream" id="proceso">
         <div class="container">
-          <header class="section-header header-left">
+          <header class="section-header header-left header-split">
             <h2 class="section-title" data-i18n="procesoTitle">PROCESO</h2>
-            <p class="section-subtitle section-subtitle-italic" data-i18n="procesoSubtitle">
+            <p class="section-subtitle" data-i18n="procesoSubtitle">
               Metodología operativa enfocada en la generación de resultados consistentes y
               sustentada en el control del riesgo.
             </p>
           </header>
-          <div class="steps-grid">
-            <div class="step-card">
-              <span class="step-icon" aria-hidden="true"
-                ><svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <polyline points="3 17 9 11 13 15 21 6" />
-                  <polyline points="14 6 21 6 21 13" /></svg
-              ></span>
-              <div class="step-body">
-                <h3 class="step-title step-title-accent" data-i18n="procTitle1">
-                  Generación de rendimientos
-                </h3>
-                <p class="step-desc" data-i18n="procDesc1">
-                  Winbit opera contratos de futuros en mercados internacionales con el objetivo de
-                  generar rendimientos en USD sobre el capital administrado. La operatoria se basa
-                  en una estrategia previamente definida, aplicada bajo criterios técnicos y
-                  enfocada en lograr consistencia en los resultados a lo largo del tiempo.
-                </p>
-              </div>
-            </div>
-            <div class="step-card">
-              <span class="step-icon" aria-hidden="true"
-                ><svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
-                  <polyline points="9 12 11.5 14.5 15.5 10" /></svg
-              ></span>
-              <div class="step-body">
-                <h3 class="step-title step-title-accent" data-i18n="procTitle2">
-                  Gestión del capital
-                </h3>
-                <p class="step-desc" data-i18n="procDesc2">
-                  El inversor aporta capital a su cuenta personal de Winbit y nuestro equipo lo
-                  integra a la operatoria diaria. La gestión se realiza bajo una estrategia con
-                  evidencia estadística positiva, orientada al crecimiento sostenido en un marco de
-                  control del riesgo.
-                </p>
-              </div>
-            </div>
-            <div class="step-card">
-              <span class="step-icon" aria-hidden="true"
-                ><svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <circle cx="12" cy="12" r="8.5" />
-                  <polyline points="12 8 12 12 15 14" /></svg
-              ></span>
-              <div class="step-body">
-                <h3 class="step-title step-title-accent" data-i18n="procTitle3">
-                  Disponibilidad de la inversión
-                </h3>
-                <p class="step-desc" data-i18n="procDesc3">
-                  El capital administrado permanece disponible para el inversor en todo momento. La
-                  estructura permite solicitar retiros sin períodos de permanencia obligatorios,
-                  manteniendo liquidez mientras el dinero continúa siendo gestionado dentro de la
-                  estrategia operativa.
-                </p>
-              </div>
-            </div>
-            <div class="step-card">
-              <span class="step-icon" aria-hidden="true"
-                ><svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect x="4" y="12" width="3" height="7" />
-                  <rect x="10.5" y="7" width="3" height="12" />
-                  <rect x="17" y="3" width="3" height="16" /></svg
-              ></span>
-              <div class="step-body">
-                <h3 class="step-title step-title-accent" data-i18n="procTitle4">
-                  Seguimiento de resultados
-                </h3>
-                <p class="step-desc" data-i18n="procDesc4">
-                  Cada usuario puede visualizar la evolución de su inversión desde la plataforma,
-                  con actualizaciones periódicas basadas en los resultados de la operatoria. Esto
-                  permite un seguimiento claro y continuo del desempeño.
-                </p>
-              </div>
-            </div>
-          </div>
+          <ol class="process-timeline">
+            <li class="process-step">
+              <h3 class="process-step-title" data-i18n="procTitle1">Generación de rendimientos</h3>
+              <p class="process-step-desc" data-i18n="procDesc1">
+                Winbit opera contratos de futuros en mercados internacionales con el objetivo de
+                generar rendimientos en USD sobre el capital administrado. La operatoria se basa en
+                una estrategia previamente definida, aplicada bajo criterios técnicos y enfocada en
+                lograr consistencia en los resultados a lo largo del tiempo.
+              </p>
+            </li>
+            <li class="process-step">
+              <h3 class="process-step-title" data-i18n="procTitle2">Gestión del capital</h3>
+              <p class="process-step-desc" data-i18n="procDesc2">
+                El inversor aporta capital a su cuenta personal de Winbit y nuestro equipo lo
+                integra a la operatoria diaria. La gestión se realiza bajo una estrategia con
+                evidencia estadística positiva, orientada al crecimiento sostenido en un marco de
+                control del riesgo.
+              </p>
+            </li>
+            <li class="process-step">
+              <h3 class="process-step-title" data-i18n="procTitle3">
+                Disponibilidad de la inversión
+              </h3>
+              <p class="process-step-desc" data-i18n="procDesc3">
+                El capital administrado permanece disponible para el inversor en todo momento. La
+                estructura permite solicitar retiros sin períodos de permanencia obligatorios,
+                manteniendo liquidez mientras el dinero continúa siendo gestionado dentro de la
+                estrategia operativa.
+              </p>
+            </li>
+            <li class="process-step">
+              <h3 class="process-step-title" data-i18n="procTitle4">Seguimiento de resultados</h3>
+              <p class="process-step-desc" data-i18n="procDesc4">
+                Cada usuario puede visualizar la evolución de su inversión desde la plataforma, con
+                actualizaciones periódicas basadas en los resultados de la operatoria. Esto permite
+                un seguimiento claro y continuo del desempeño.
+              </p>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -243,17 +180,21 @@
       <!-- Section 3: Inversión -->
       <section class="section section-dark" id="inversion">
         <div class="container">
-          <header class="section-header header-right">
-            <span class="section-kicker" data-i18n="inversionKicker">Gestión activa en USD</span>
-            <h2 class="section-title" data-i18n="inversionTitle">INVERSIÓN</h2>
-            <p class="section-subtitle section-subtitle-italic" data-i18n="inversionSubtitle">
-              Estructura diseñada para permitir flexibilidad y acceso permanente al capital.
-            </p>
-          </header>
-          <ul class="benefit-chips">
-            <li class="benefit-chip" data-i18n="chipSinMinimo">Sin monto mínimo de ingreso</li>
-            <li class="benefit-chip" data-i18n="chipSinCosto">Sin costo de depósitos ni retiros</li>
-          </ul>
+          <div class="inversion-intro">
+            <header class="section-header header-left">
+              <span class="section-kicker" data-i18n="inversionKicker">Gestión activa en USD</span>
+              <h2 class="section-title" data-i18n="inversionTitle">INVERSIÓN</h2>
+              <p class="section-subtitle" data-i18n="inversionSubtitle">
+                Estructura diseñada para permitir flexibilidad y acceso permanente al capital.
+              </p>
+            </header>
+            <ul class="benefit-chips">
+              <li class="benefit-chip" data-i18n="chipSinMinimo">Sin monto mínimo de ingreso</li>
+              <li class="benefit-chip" data-i18n="chipSinCosto">
+                Sin costo de depósitos ni retiros
+              </li>
+            </ul>
+          </div>
           <div class="steps-grid">
             <div class="step-card">
               <span class="step-icon" aria-hidden="true"
@@ -610,7 +551,7 @@
                 >HISTÓRICOS</span
               >
             </h2>
-            <p class="section-subtitle section-subtitle-italic" data-i18n="resultadosSubtitle">
+            <p class="section-subtitle" data-i18n="resultadosSubtitle">
               Rendimientos anuales en USD, netos de comisiones del servicio.
             </p>
           </header>
@@ -619,15 +560,15 @@
               <div class="results-summary-stat">
                 <span
                   class="results-summary-value"
-                  data-target="135.4"
+                  data-target="143.8"
                   data-decimals="1"
                   data-prefix="+"
                   data-suffix="%"
                   data-duration="2600"
-                  >+135,4%</span
+                  >+143,8%</span
                 >
                 <span class="results-summary-label" data-i18n="resultadosAcumLabel"
-                  >acumulado neto jun 2022 – sep 2026</span
+                  >acumulado neto jun 2022 – nov 2026</span
                 >
               </div>
               <span class="results-summary-sep"></span>
@@ -662,9 +603,9 @@
               </div>
               <span class="results-summary-sep"></span>
               <div class="results-summary-stat">
-                <span class="results-summary-value" data-target="42" data-duration="1600">42</span>
+                <span class="results-summary-value" data-target="43" data-duration="1600">43</span>
                 <span class="results-summary-label" data-i18n="resultadosMesesLabel"
-                  >de 52 meses con resultado positivo</span
+                  >de 54 meses con resultado positivo</span
                 >
               </div>
             </div>
@@ -699,15 +640,15 @@
             </div>
             <span class="result-divider"></span>
             <div class="result-card">
-              <span class="result-pct" data-value="6.8"
-                ><span class="result-num">6,8</span><span class="pct-sign">%</span></span
+              <span class="result-pct" data-value="10.6"
+                ><span class="result-num">10,6</span><span class="pct-sign">%</span></span
               >
               <span class="result-year">2026</span>
             </div>
           </div>
           <p class="results-disclaimer" data-i18n="resultadosDisclaimer">
             Rendimientos netos de comisiones, Cuenta Inversor (30%). 2022 desde junio; 2026 hasta
-            septiembre. Resultados históricos. No garantizan resultados futuros.
+            noviembre. Resultados históricos. No garantizan resultados futuros.
           </p>
           <div class="section-cta">
             <a

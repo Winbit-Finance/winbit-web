@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Observe elements for animation
   document
     .querySelectorAll(
-      '.step-card, .investment-item, .transparency-item, .faq-item, .section-header',
+      '.step-card, .process-step, .investment-item, .transparency-item, .faq-item, .section-header',
     )
     .forEach((el) => {
       if (!el.classList.contains('section-header')) {

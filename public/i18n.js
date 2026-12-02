@@ -57,12 +57,12 @@ const translations = {
     resultadosTitleLine1: 'Resultados',
     resultadosTitleLine2: 'históricos',
     resultadosSubtitle: 'Rendimientos anuales en USD, netos de comisiones del servicio.',
-    resultadosAcumLabel: 'acumulado neto jun 2022 – sep 2026',
+    resultadosAcumLabel: 'acumulado neto jun 2022 – nov 2026',
     resultadosPromedioLabel: 'promedio anual neto 2023–2025',
     resultadosMensualLabel: 'media mensual neta',
-    resultadosMesesLabel: 'de 52 meses con resultado positivo',
+    resultadosMesesLabel: 'de 54 meses con resultado positivo',
     resultadosDisclaimer:
-      'Rendimientos netos de comisiones, Cuenta Inversor (30%). 2022 desde junio; 2026 hasta septiembre. Resultados históricos. No garantizan resultados futuros.',
+      'Rendimientos netos de comisiones, Cuenta Inversor (30%). 2022 desde junio; 2026 hasta noviembre. Resultados históricos. No garantizan resultados futuros.',
     ctaQuieroInvertir: 'Quiero invertir',
     ctaWhatsApp: 'Hacé tu consulta por WhatsApp',
 
@@ -224,12 +224,12 @@ const translations = {
     resultadosTitleLine1: 'Historical',
     resultadosTitleLine2: 'returns',
     resultadosSubtitle: 'Annual returns in USD, net of service fees.',
-    resultadosAcumLabel: 'cumulative net, Jun 2022 – Sep 2026',
+    resultadosAcumLabel: 'cumulative net, Jun 2022 – Nov 2026',
     resultadosPromedioLabel: 'net annual average 2023–2025',
     resultadosMensualLabel: 'net monthly average',
-    resultadosMesesLabel: 'of 52 months with a positive result',
+    resultadosMesesLabel: 'of 54 months with a positive result',
     resultadosDisclaimer:
-      'Returns net of fees, Investor Account (30%). 2022 from June; 2026 through September. Historical results. They do not guarantee future results.',
+      'Returns net of fees, Investor Account (30%). 2022 from June; 2026 through November. Historical results. They do not guarantee future results.',
     ctaQuieroInvertir: 'I want to invest',
     ctaWhatsApp: 'Ask us on WhatsApp',
 
@@ -340,6 +340,7 @@ let currentLang = localStorage.getItem('winbit-lang') || 'es';
 function applyTranslations(lang) {
   currentLang = lang;
   localStorage.setItem('winbit-lang', lang);
+  document.documentElement.lang = lang;
 
   // Update all elements with data-i18n attribute
   document.querySelectorAll('[data-i18n]').forEach((el) => {
