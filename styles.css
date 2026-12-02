@@ -1332,6 +1332,12 @@ img {
     grid-column: 1 / -1;
     margin-top: clamp(4rem, 7vw, 5.5rem);
   }
+
+  /* La plataforma del inversor ocupa todo el ancho, debajo de las condiciones. */
+  #inversion .product-block {
+    grid-column: 1 / -1;
+    margin-top: clamp(4rem, 7vw, 5.5rem);
+  }
 }
 
 /* Tagline decorativo, esquina inferior derecha (referencia GPT). */
@@ -2552,4 +2558,210 @@ body.menu-open .header {
   background-size: auto;
   background-position: center -228px;
   background-attachment: scroll;
+}
+
+/* ==================== Producto: app del inversor y reporte mensual ==================== */
+/* Capturas de la cuenta DEMO "Inversor Winbit" (cifras de demostración).
+   App: dos teléfonos sobrios en Inversión (oscuro). Reporte: dos páginas en
+   Transparencia (crema). Sin sombras exageradas ni mockups de dispositivo:
+   un marco fino alcanza para que se lean como pantallas. */
+.product-block {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+  margin: var(--spacing-lg) 0 0;
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid rgba(71, 151, 133, 0.18);
+}
+
+.product-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: var(--wb-cream);
+  margin-bottom: 14px;
+}
+
+.product-desc {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: rgba(236, 228, 213, 0.72);
+  max-width: 52ch;
+}
+
+.product-points {
+  list-style: none;
+  margin-top: 22px;
+  display: grid;
+  gap: 10px;
+}
+
+.product-points li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: rgba(236, 228, 213, 0.86);
+}
+
+.product-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 10px;
+  height: 1px;
+  background: var(--wb-green-2);
+}
+
+.product-figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.product-figure figcaption {
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--wb-gray);
+}
+
+.product-note {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: rgba(167, 170, 162, 0.85);
+}
+
+/* --- Teléfonos --- */
+.product-phones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+  max-width: 560px;
+}
+
+.phone-frame {
+  padding: 5px;
+  border-radius: 26px;
+  border: 1px solid rgba(236, 228, 213, 0.16);
+  background: #070908;
+  box-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.9);
+}
+
+.phone-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 21px;
+}
+
+/* El segundo teléfono baja un poco: se lee como recorrido, no como grilla. */
+.phone--offset {
+  margin-top: 40px;
+}
+
+.phone figcaption {
+  text-align: center;
+}
+
+/* --- Páginas del reporte --- */
+.product-block--report {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 0;
+  margin-bottom: var(--spacing-lg);
+}
+
+.section-cream .product-title {
+  color: var(--wb-ink);
+}
+
+.section-cream .product-desc {
+  color: var(--wb-ink-muted);
+}
+
+.section-cream .product-note,
+.section-cream .product-figure figcaption {
+  color: rgba(20, 20, 15, 0.56);
+}
+
+.report-pages {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.report-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--wb-ink-border);
+  box-shadow: 0 18px 40px -26px rgba(20, 20, 15, 0.55);
+}
+
+@media (min-width: 768px) {
+  .report-pages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .product-block--app {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 520px);
+    column-gap: 64px;
+    align-items: center;
+  }
+
+  .product-block--app .product-note {
+    grid-column: 1 / -1;
+  }
+
+  .product-phones {
+    gap: 24px;
+    margin-left: auto;
+    width: 100%;
+  }
+
+  .phone--offset {
+    margin-top: 64px;
+  }
+}
+
+@media (max-width: 767px) {
+  .product-block {
+    gap: 24px;
+    margin-top: 2.5rem;
+    padding-top: 2.5rem;
+  }
+
+  .product-block--report {
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .phone-frame {
+    padding: 4px;
+    border-radius: 18px;
+  }
+
+  .phone-frame img {
+    border-radius: 14px;
+  }
+
+  .phone--offset {
+    margin-top: 28px;
+  }
+
+  .product-figure figcaption {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+  }
 }

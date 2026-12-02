@@ -127,6 +127,35 @@ const translations = {
     footerName: 'Winbit – Gestión Activa en USD',
     footerCopy: '© 2026 Winbit. Todos los derechos reservados.',
 
+    // Producto: plataforma del inversor y reporte mensual (cuenta demo)
+    appKicker: 'La plataforma del inversor',
+    appTitle: 'Mostramos el detalle de cada operación',
+    appDesc:
+      'Desde la aplicación, cada inversor sigue su cuenta en USD: el valor del portafolio, el rendimiento del mes y del año, y el historial operativo con cada operación registrada.',
+    appPoint1: 'Saldo actualizado todos los días a las 19:00 (UTC-3)',
+    appPoint2: 'Rendimiento del mes, del año y desde el ingreso',
+    appPoint3: 'Cada operación con contrato, dirección y resultado',
+    appCap1: 'Resumen de la cuenta',
+    appCap2: 'Historial operativo',
+    appAlt1:
+      'Pantalla de inicio de la aplicación Winbit con el valor del portafolio y el rendimiento acumulado de una cuenta de demostración',
+    appAlt2:
+      'Historial operativo de la aplicación Winbit: cada operación con contrato, dirección, fecha y resultado en USD',
+    productoNota:
+      'Capturas de una cuenta de demostración: las cifras no corresponden a ningún inversor real.',
+    reporteKicker: 'Reporte mensual',
+    reporteTitle: 'Cada mes, todo por escrito',
+    reporteDesc:
+      'Cada inversor recibe un reporte mensual con el resumen de su portafolio, la evolución del capital mes a mes, los ingresos, retiros y comisiones liquidadas, y el rendimiento neto de cada período. También se descarga desde la aplicación.',
+    reporteCap1: 'Resumen del portafolio',
+    reporteCap2: 'Evolución mes a mes',
+    reporteAlt1:
+      'Página del reporte mensual con el resumen del portafolio: capital administrado, rendimiento del mes, del año y desde el ingreso',
+    reporteAlt2:
+      'Página del reporte mensual con la evolución del portafolio: capital, ingresos, retiros, comisiones y rendimiento neto de cada mes',
+    reporteNota:
+      'Reporte de una cuenta de demostración: las cifras no corresponden a ningún inversor real.',
+
     // Preguntas
     preguntasTitle: 'Preguntas',
     faq1Q: '¿En qué mercados operan?',
@@ -293,6 +322,35 @@ const translations = {
     footerName: 'Winbit – Active Management in USD',
     footerCopy: '© 2026 Winbit. All rights reserved.',
 
+    // Product: investor platform and monthly report (demo account)
+    appKicker: 'The investor platform',
+    appTitle: 'We show the detail of every trade',
+    appDesc:
+      'From the app, each investor follows their USD account: portfolio value, monthly and yearly performance, and the trading history with every recorded trade.',
+    appPoint1: 'Balance updated every day at 19:00 (UTC-3)',
+    appPoint2: 'Performance for the month, the year and since inception',
+    appPoint3: 'Every trade with contract, direction and result',
+    appCap1: 'Account summary',
+    appCap2: 'Trading history',
+    appAlt1:
+      'Home screen of the Winbit app showing portfolio value and cumulative performance for a demo account',
+    appAlt2:
+      'Trading history in the Winbit app: every trade with contract, direction, date and result in USD',
+    productoNota:
+      'Screens from a demo account (the app is shown in Spanish): figures do not belong to any real investor.',
+    reporteKicker: 'Monthly report',
+    reporteTitle: 'Every month, everything in writing',
+    reporteDesc:
+      'Each investor receives a monthly report with a portfolio summary, month-by-month capital evolution, deposits, withdrawals and fees charged, and the net return for each period. It can also be downloaded from the app.',
+    reporteCap1: 'Portfolio summary',
+    reporteCap2: 'Month-by-month evolution',
+    reporteAlt1:
+      'Monthly report page with the portfolio summary: managed capital and performance for the month, the year and since inception',
+    reporteAlt2:
+      'Monthly report page with portfolio evolution: capital, deposits, withdrawals, fees and net return for each month',
+    reporteNota:
+      'Report from a demo account (in Spanish): figures do not belong to any real investor.',
+
     // Preguntas
     preguntasTitle: 'FAQ',
     faq1Q: 'What markets do you operate in?',
@@ -347,6 +405,14 @@ function applyTranslations(lang) {
     const key = el.getAttribute('data-i18n');
     if (translations[lang][key]) {
       el.textContent = translations[lang][key];
+    }
+  });
+
+  // Textos alternativos de imágenes (data-i18n-alt)
+  document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-alt');
+    if (translations[lang][key]) {
+      el.setAttribute('alt', translations[lang][key]);
     }
   });
 
