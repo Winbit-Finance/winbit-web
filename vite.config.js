@@ -1,6 +1,34 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+// i18n.js y main.js viven en public/ y se sirven tal cual (no pasan por el
+// bundle). Para que después de un deploy el navegador o Cloudflare no sigan
+// sirviendo la versión vieja junto al HTML nuevo, cada <script> que los carga
+// recibe ?v=<hash del contenido>: si el archivo cambia, cambia la URL.
+const LEGACY_SCRIPTS = ['i18n.js', 'main.js'];
+
+function versionLegacyScripts() {
+  const hashOf = (name) =>
+    createHash('sha256')
+      .update(readFileSync(fileURLToPath(new URL(`./public/${name}`, import.meta.url))))
+      .digest('hex')
+      .slice(0, 10);
+  return {
+    name: 'winbit-version-legacy-scripts',
+    transformIndexHtml(html) {
+      // <script src="i18n.js"> o <script src="/i18n.js"> (páginas en subcarpetas).
+      return html.replace(
+        /(<script[^>]*\ssrc=")(\/?)([\w-]+\.js)(")/g,
+        (match, pre, slash, name, post) =>
+          LEGACY_SCRIPTS.includes(name) ? `${pre}${slash}${name}?v=${hashOf(name)}${post}` : match,
+      );
+    },
+  };
+}
 
 export default defineConfig({
   // Important: the app is served under the /app route (BrowserRouter basename),
@@ -9,6 +37,7 @@ export default defineConfig({
   base: '/',
   plugins: [
     react(),
+    versionLegacyScripts(),
     VitePWA({
       // La raíz es la landing estática: ya no necesita service worker. Los
       // visitantes que todavía tienen el SW de cuando la raíz era la app React
@@ -23,9 +52,10 @@ export default defineConfig({
       manifest: {
         name: 'Winbit',
         short_name: 'Winbit',
-        description: 'Portfolio Management for Investors',
-        theme_color: '#58b098',
-        background_color: '#ffffff',
+        description: 'Gestión activa de capital en USD',
+        lang: 'es',
+        theme_color: '#0d0f0e',
+        background_color: '#0d0f0e',
         display: 'standalone',
         start_url: '/',
         scope: '/',
