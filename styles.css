@@ -897,6 +897,74 @@ img {
   color: rgba(236, 228, 213, 0.6);
 }
 
+/* Ejemplo numérico de la comisión: 4 pasos en fila (columna en el celular). */
+.comision-ejemplo {
+  margin-top: var(--spacing-md);
+  padding: 22px 20px;
+  border: 1px dashed var(--color-border-accent);
+  border-radius: 10px;
+  background: var(--color-accent-dim);
+}
+
+.comision-ejemplo-title {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--wb-green-2);
+  margin-bottom: 14px;
+}
+
+.ejemplo-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.ejemplo-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ejemplo-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.4vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-white);
+}
+
+.ejemplo-label {
+  font-size: 0.85rem;
+  color: rgba(236, 228, 213, 0.68);
+}
+
+.ejemplo-step.is-result .ejemplo-value {
+  color: var(--wb-green-2);
+}
+
+@media (min-width: 768px) {
+  .ejemplo-steps {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 48px;
+  }
+
+  .ejemplo-step:not(:last-child)::after {
+    content: '→';
+    position: absolute;
+    right: -34px;
+    top: 0.2em;
+    font-size: 1.2rem;
+    color: var(--wb-green-2);
+  }
+}
+
 /* Recurso interno de cada tarjeta: entramado en la esquina y una barra que
    muestra el reparto de la rentabilidad nueva (lo que queda para el
    inversor y la comisión). */

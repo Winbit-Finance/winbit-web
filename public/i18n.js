@@ -34,10 +34,10 @@ const translations = {
     resultadosHeadlineA: 'Así rindió el capital, ',
     resultadosHeadlineB: 'año por año',
     contactoKicker: 'Contacto',
-    contactoHeadlineA: 'Hablemos de ',
-    contactoHeadlineB: 'tus ahorros',
+    contactoHeadlineA: 'Escribinos y ',
+    contactoHeadlineB: 'te contamos cómo funciona',
     contactoDesc:
-      'Escribinos por WhatsApp o por correo y te contamos cómo funciona. Respondemos dentro de las 24 horas hábiles.',
+      'Por WhatsApp o por correo. Respondemos dentro de las 24 horas hábiles.',
     procesoDesc:
       'Tu capital se suma a nuestra operatoria diaria en contratos de futuros de mercados internacionales. Seguimos una estrategia con evidencia estadística positiva y cuidamos el riesgo primero, buscando una rentabilidad consistente en USD para tus ahorros.',
     procesoFact1Value: '43 de 54',
@@ -70,6 +70,15 @@ const translations = {
     comisionTitle: 'Solo cobramos sobre la rentabilidad nueva',
     comisionIntro:
       'El porcentaje depende del tamaño de tu cuenta y se liquida cada trimestre o al hacer un retiro. Si en el período no hay ganancia, no se cobra.',
+    ejemploTitle: 'Un ejemplo con la Cuenta Inversor (30%)',
+    ejemplo1Value: 'USD 1.000',
+    ejemplo1Label: 'ingresás',
+    ejemplo2Value: 'USD 1.200',
+    ejemplo2Label: 'al cierre del período: USD 200 de ganancia',
+    ejemplo3Value: 'USD 60',
+    ejemplo3Label: 'de comisión: el 30% de esos USD 200',
+    ejemplo4Value: 'USD 1.140',
+    ejemplo4Label: 'queda en tu cuenta',
 
     // Resultados históricos
     resultadosSubtitle: 'Rendimientos anuales en USD, netos de comisiones del servicio.',
@@ -200,10 +209,10 @@ const translations = {
     resultadosHeadlineA: 'How capital has performed, ',
     resultadosHeadlineB: 'year by year',
     contactoKicker: 'Contact',
-    contactoHeadlineA: "Let's talk about ",
-    contactoHeadlineB: 'your savings',
+    contactoHeadlineA: 'Write to us and ',
+    contactoHeadlineB: "we'll show you how it works",
     contactoDesc:
-      'Message us on WhatsApp or by email and we will tell you how it works. We reply within 24 business hours.',
+      'On WhatsApp or by email. We reply within 24 business hours.',
     procesoDesc:
       'Your capital joins our daily trading in futures contracts on international markets. We follow a strategy with positive statistical evidence and put risk control first, seeking consistent USD returns on your savings.',
     procesoFact1Value: '43 of 54',
@@ -236,6 +245,15 @@ const translations = {
     comisionTitle: 'We only charge on new returns',
     comisionIntro:
       'The percentage depends on your account size and is settled quarterly or when you make a withdrawal. If there is no gain in the period, no fee is charged.',
+    ejemploTitle: 'An example with the Investor Account (30%)',
+    ejemplo1Value: 'USD 1,000',
+    ejemplo1Label: 'you deposit',
+    ejemplo2Value: 'USD 1,200',
+    ejemplo2Label: 'at the end of the period: USD 200 gain',
+    ejemplo3Value: 'USD 60',
+    ejemplo3Label: 'fee: 30% of that USD 200',
+    ejemplo4Value: 'USD 1,140',
+    ejemplo4Label: 'stays in your account',
 
     // Resultados históricos
     resultadosSubtitle: 'Annual returns in USD, net of service fees.',
