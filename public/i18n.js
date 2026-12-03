@@ -20,42 +20,60 @@ const translations = {
     ctaConocerWinbit: 'Conocer Winbit',
     ctaVerResultados: 'Ver resultados históricos',
 
-    // Proceso
-    procesoTitle: 'Proceso',
-    procesoSubtitle:
-      'Metodología operativa enfocada en la generación de resultados consistentes y sustentada en el control del riesgo.',
-
-    // Inversión
-    inversionKicker: 'Gestión activa en USD',
-    inversionTitle: 'Inversión',
-
-    // Transparencia
-    transparenciaTitle: 'Transparencia',
-    transparenciaItem1Title: 'Registro de operaciones',
-    transparenciaItem1Desc:
-      'Cada operación queda registrada con fecha, instrumento y resultado. El inversor tiene acceso al historial consolidado de la operatoria.',
-    transparenciaItem2Title: 'Confirmaciones documentales',
-    transparenciaItem2Desc:
-      'Los depósitos y retiros se acreditan con respaldo documental formal, garantizando trazabilidad completa de cada movimiento de capital.',
-    transparenciaItem3Title: 'Reportes periódicos',
-    transparenciaItem3Desc:
-      'Se emiten reportes mensuales con el detalle del desempeño del período, disponibles para cada usuario dentro de la plataforma personal.',
-    transparenciaItem4Title: 'Panel privado',
-    transparenciaItem4Desc:
-      'Acceso individual con actualización diaria del saldo, resultado acumulado y estado de la cuenta en tiempo operativo.',
-    transparenciaClosing:
-      'Todas las operaciones y movimientos se encuentran documentados, permitiendo un seguimiento claro y trazable del capital a través de reportes, nuestro registro histórico y un acceso personalizado.',
-    trayectoriaTitle: 'Trayectoria',
-    trayectoriaDesc:
-      'Más de 6 años en mercados financieros internacionales; más de 4 con la operatoria actual de futuros.',
-    custodiaTitle: 'Custodia del capital',
-    custodiaDesc:
-      'El capital está denominado en USD y se custodia en entidades bancarias del exterior, bajo marcos de alto resguardo patrimonial.',
+    // Proceso, Inversión y Transparencia: etiqueta + titular + párrafo + 3 datos
+    procesoKicker: 'Proceso',
+    procesoHeadlineA: 'Cada operación sigue ',
+    procesoHeadlineB: 'una estrategia definida',
+    procesoHeadlineC: ' de antemano',
+    inversionHeadlineA: 'Tus ahorros en USD, ',
+    inversionHeadlineB: 'disponibles',
+    inversionHeadlineC: ' cuando los necesitás',
+    transparenciaHeadlineA: 'Todo lo que pasa con tu capital queda ',
+    transparenciaHeadlineB: 'documentado',
+    resultadosKicker: 'Resultados históricos',
+    resultadosHeadlineA: 'Así rindió el capital, ',
+    resultadosHeadlineB: 'año por año',
+    cuentaParaVos: 'Para vos',
+    cuentaComision: 'Comisión',
+    contactoKicker: 'Contacto',
+    contactoHeadlineA: 'Hablemos de ',
+    contactoHeadlineB: 'tus ahorros',
+    contactoDesc:
+      'Escribinos por WhatsApp o por correo y te contamos cómo funciona. Respondemos dentro de las 24 horas hábiles.',
+    procesoDesc:
+      'Tu capital se suma a nuestra operatoria diaria en contratos de futuros de mercados internacionales. Seguimos una estrategia con evidencia estadística positiva y cuidamos el riesgo primero, buscando una rentabilidad consistente en USD para tus ahorros.',
+    procesoFact1Value: '43 de 54',
+    procesoFact1Label: 'meses con resultado positivo, de junio 2022 a noviembre 2026',
+    procesoFact2Value: '+4 años',
+    procesoFact2Label: 'con la operatoria actual de futuros',
+    procesoFact3Value: '+6 años',
+    procesoFact3Label: 'en mercados financieros internacionales',
+    procesoFactNota: 'Resultados históricos: no garantizan resultados futuros.',
+    inversionKicker: 'Inversión',
+    inversionDesc:
+      'Abrís tu cuenta personal y depositás en ARS, USD, USDT, USDC o por transferencia internacional (SWIFT o IBAN): todo se acredita en USD. No hay permanencia mínima, así que tus ahorros buscan rentabilidad sin quedar atados.',
+    inversionFact1Value: 'Sin mínimo',
+    inversionFact1Label: 'de ingreso: empezás con el monto que elijas',
+    inversionFact2Value: 'Sin costo',
+    inversionFact2Label: 'para depositar ni para retirar',
+    inversionFact3Value: '24 h hábiles',
+    inversionFact3Label: 'es el plazo habitual para procesar un retiro, con su comprobante',
+    transparenciaKicker: 'Transparencia',
+    transparenciaDesc:
+      'Desde el contrato hasta cada retiro, cada paso tiene su respaldo. Así seguís tus ahorros y su rentabilidad sin tener que preguntar.',
+    transparenciaFact1Value: 'Contrato digital',
+    transparenciaFact1Label: 'entre las partes, con firma electrónica',
+    transparenciaFact2Value: 'Comprobantes',
+    transparenciaFact2Label: 'por correo electrónico de cada depósito y cada retiro',
+    transparenciaFact3Value: 'En USD',
+    transparenciaFact3Label:
+      'el capital se custodia en entidades bancarias del exterior, bajo marcos de alto resguardo patrimonial',
+    comisionKicker: 'Comisión del servicio',
+    comisionTitle: 'Solo cobramos sobre la rentabilidad nueva',
+    comisionIntro:
+      'El porcentaje depende del tamaño de tu cuenta y se liquida cada trimestre o al hacer un retiro. Si en el período no hay ganancia, no se cobra.',
 
     // Resultados históricos
-    resultadosTitle: 'Resultados históricos',
-    resultadosTitleLine1: 'Resultados',
-    resultadosTitleLine2: 'históricos',
     resultadosSubtitle: 'Rendimientos anuales en USD, netos de comisiones del servicio.',
     resultadosAcumLabel: 'acumulado neto jun 2022 – nov 2026',
     resultadosPromedioLabel: 'promedio anual neto 2023–2025',
@@ -66,15 +84,7 @@ const translations = {
     ctaQuieroInvertir: 'Quiero invertir',
     ctaWhatsApp: 'Hacé tu consulta por WhatsApp',
 
-    // Inversión
-    chipSinMinimo: 'Sin monto mínimo de ingreso',
-    chipSinCosto: 'Sin costo de depósitos ni retiros',
-    ingresoTitle: 'Ingreso de capital',
-    ingresoDesc:
-      'El capital puede ingresarse en ARS, USD, USDT, USDC o mediante transferencias bancarias internacionales bajo estándares SWIFT e IBAN. Todos los aportes son acreditados bajo denominación en USD dentro de la estructura operativa.',
-    comisionTitle: 'Comisión del servicio',
-    comisionIntro:
-      'La comisión depende del tamaño de la cuenta y se calcula solo sobre la nueva rentabilidad positiva.',
+    // Inversión: tarjetas de comisión
     cuentaInversor: 'Cuenta Inversor',
     cuentaInversorRango: 'Hasta USD 25.000',
     cuentaCore: 'Cuenta Core',
@@ -82,48 +92,11 @@ const translations = {
     cuentaGold: 'Cuenta Gold',
     cuentaGoldRango: 'Más de USD 50.000',
     cuentaNota: 'sobre la nueva rentabilidad positiva',
-    comisionFootnote:
-      'La comisión se liquida trimestralmente o al realizar un retiro. Solo se cobra sobre rentabilidad nueva: si no hay ganancia en el período, no se cobra.',
 
     // Textos de secciones (Proceso, Inversión, Transparencia, footer)
-    procTitle1: 'Generación de rendimientos',
-    procDesc1:
-      'Winbit opera contratos de futuros en mercados internacionales con el objetivo de generar rendimientos en USD sobre el capital administrado. La operatoria se basa en una estrategia previamente definida, aplicada bajo criterios técnicos y enfocada en lograr consistencia en los resultados a lo largo del tiempo.',
-    procTitle2: 'Gestión del capital',
-    procDesc2:
-      'El inversor aporta capital a su cuenta personal de Winbit y nuestro equipo lo integra a la operatoria diaria. La gestión se realiza bajo una estrategia con evidencia estadística positiva, orientada al crecimiento sostenido en un marco de control del riesgo.',
-    procTitle3: 'Disponibilidad de la inversión',
-    procDesc3:
-      'El capital administrado permanece disponible para el inversor en todo momento. La estructura permite solicitar retiros sin períodos de permanencia obligatorios, manteniendo liquidez mientras el dinero continúa siendo gestionado dentro de la estrategia operativa.',
-    procTitle4: 'Seguimiento de resultados',
-    procDesc4:
-      'Cada usuario puede visualizar la evolución de su inversión desde la plataforma, con actualizaciones periódicas basadas en los resultados de la operatoria. Esto permite un seguimiento claro y continuo del desempeño.',
-    inversionSubtitle:
-      'Estructura diseñada para permitir flexibilidad y acceso permanente al capital.',
-    invTitle2: 'Acceso y monitoreo',
-    invDesc2:
-      'Cada inversor dispone de una aplicación personal con actualización diaria del saldo al cierre del mercado de futuros norteamericano (19:00 UTC-3). El capital administrado se visualiza en USD y la información refleja el resultado consolidado de la operatoria diaria.',
-    invTitle3: 'Liquidez y retiros',
-    invDesc3:
-      'Los ingresos y retiros pueden solicitarse sin restricciones contractuales de permanencia. Las solicitudes se procesan habitualmente dentro de las 24 horas hábiles, con confirmación documental de la operación.',
-    invTitle4: 'Relación contractual',
-    invDesc4:
-      'La relación se formaliza mediante un contrato digital entre las partes, con firma electrónica y respaldo jurídico-documental de cada operación.',
     taglineL1: 'Capital',
     taglineL2: 'en movimiento,',
     taglineL3: 'con criterio',
-    transTitle1: 'Registro operativo',
-    transDesc1:
-      'Cada operación queda registrada con fecha, instrumento y resultado. El inversor tiene acceso al historial consolidado de la operatoria.',
-    transTitle2: 'Reportes periódicos',
-    transDesc2:
-      'Se emiten reportes mensuales con el detalle del desempeño del período, disponibles para cada usuario dentro de la plataforma personal.',
-    transTitle3: 'Confirmaciones documentales',
-    transDesc3:
-      'Los depósitos y retiros se acreditan con comprobantes por correo electrónico y respaldo documental formal, garantizando la trazabilidad completa de cada movimiento.',
-    transTitle4: 'Acceso histórico y trazabilidad',
-    transDesc4:
-      'La aplicación actualiza el saldo diariamente al cierre del mercado (19:00 UTC-3) y permite consultar el historial completo de movimientos de la cuenta.',
     footerName: 'Winbit – Gestión Activa en USD',
     footerCopy: '© 2026 Winbit. Todos los derechos reservados.',
 
@@ -181,7 +154,6 @@ const translations = {
       'No hay monto mínimo de ingreso ni costo de depósitos o retiros. Winbit cobra una comisión sobre la nueva rentabilidad positiva: 30% en Cuenta Inversor (hasta USD 25.000), 25% en Cuenta Core (USD 25.000 a 50.000) y 20% en Cuenta Gold (más de USD 50.000). Se liquida trimestralmente o al realizar un retiro; si no hay ganancia en el período, no se cobra.',
 
     // Contacto
-    contactoTitle: 'Contacto',
     contactoEmailLabel: 'Correo electrónico',
     contactoEmail: 'contacto@winbit.com.ar',
     contactoWhatsAppLabel: 'WhatsApp de atención directa',
@@ -216,42 +188,60 @@ const translations = {
     ctaConocerWinbit: 'Discover Winbit',
     ctaVerResultados: 'View historical returns',
 
-    // Proceso
-    procesoTitle: 'Process',
-    procesoSubtitle:
-      'Operating methodology focused on generating consistent results, supported by risk control.',
-
-    // Inversión
-    inversionKicker: 'Active management in USD',
-    inversionTitle: 'Investment',
-
-    // Transparencia
-    transparenciaTitle: 'Transparency',
-    transparenciaItem1Title: 'Trade records',
-    transparenciaItem1Desc:
-      'Each trade is recorded with date, instrument, and result. The investor has access to the consolidated trading history.',
-    transparenciaItem2Title: 'Documentary confirmations',
-    transparenciaItem2Desc:
-      'Deposits and withdrawals are credited with formal documentary support, ensuring complete traceability of each capital movement.',
-    transparenciaItem3Title: 'Periodic reports',
-    transparenciaItem3Desc:
-      'Regular reports are issued with period performance details, available for each investor within the private platform.',
-    transparenciaItem4Title: 'Private panel',
-    transparenciaItem4Desc:
-      'Individual access with daily balance updates, cumulative results, and account status in operational time.',
-    transparenciaClosing:
-      'All operations and movements are documented, allowing clear and traceable follow-up of capital through reports, our historical record and personalized access.',
-    trayectoriaTitle: 'Track record',
-    trayectoriaDesc:
-      'Over 6 years in international financial markets; over 4 with the current futures strategy.',
-    custodiaTitle: 'Capital custody',
-    custodiaDesc:
-      'Capital is denominated in USD and held in custody at banking institutions abroad, under high-level asset protection frameworks.',
+    // Proceso, Inversión y Transparencia: etiqueta + titular + párrafo + 3 datos
+    procesoKicker: 'Process',
+    procesoHeadlineA: 'Every trade follows ',
+    procesoHeadlineB: 'a strategy defined',
+    procesoHeadlineC: ' in advance',
+    inversionHeadlineA: 'Your savings in USD, ',
+    inversionHeadlineB: 'available',
+    inversionHeadlineC: ' when you need them',
+    transparenciaHeadlineA: 'Everything that happens to your capital is ',
+    transparenciaHeadlineB: 'documented',
+    resultadosKicker: 'Historical returns',
+    resultadosHeadlineA: 'How capital has performed, ',
+    resultadosHeadlineB: 'year by year',
+    cuentaParaVos: 'For you',
+    cuentaComision: 'Fee',
+    contactoKicker: 'Contact',
+    contactoHeadlineA: "Let's talk about ",
+    contactoHeadlineB: 'your savings',
+    contactoDesc:
+      'Message us on WhatsApp or by email and we will tell you how it works. We reply within 24 business hours.',
+    procesoDesc:
+      'Your capital joins our daily trading in futures contracts on international markets. We follow a strategy with positive statistical evidence and put risk control first, seeking consistent USD returns on your savings.',
+    procesoFact1Value: '43 of 54',
+    procesoFact1Label: 'months with a positive result, June 2022 to November 2026',
+    procesoFact2Value: '4+ years',
+    procesoFact2Label: 'with the current futures strategy',
+    procesoFact3Value: '6+ years',
+    procesoFact3Label: 'in international financial markets',
+    procesoFactNota: 'Historical results: they do not guarantee future results.',
+    inversionKicker: 'Investment',
+    inversionDesc:
+      'Open your personal account and deposit in ARS, USD, USDT, USDC or by international transfer (SWIFT or IBAN): everything is credited in USD. There is no minimum holding period, so your savings seek returns without being locked in.',
+    inversionFact1Value: 'No minimum',
+    inversionFact1Label: 'to get started: begin with the amount you choose',
+    inversionFact2Value: 'No cost',
+    inversionFact2Label: 'to deposit or to withdraw',
+    inversionFact3Value: '24 h',
+    inversionFact3Label: 'business hours: the usual time to process a withdrawal, with its receipt',
+    transparenciaKicker: 'Transparency',
+    transparenciaDesc:
+      'From the contract to every withdrawal, each step is backed by documentation. So you can follow your savings and their returns without having to ask.',
+    transparenciaFact1Value: 'Digital contract',
+    transparenciaFact1Label: 'between the parties, with electronic signature',
+    transparenciaFact2Value: 'Receipts',
+    transparenciaFact2Label: 'by email for every deposit and every withdrawal',
+    transparenciaFact3Value: 'In USD',
+    transparenciaFact3Label:
+      'capital is held in custody at banking institutions abroad, under high-level asset protection frameworks',
+    comisionKicker: 'Service fee',
+    comisionTitle: 'We only charge on new returns',
+    comisionIntro:
+      'The percentage depends on your account size and is settled quarterly or when you make a withdrawal. If there is no gain in the period, no fee is charged.',
 
     // Resultados históricos
-    resultadosTitle: 'Historical returns',
-    resultadosTitleLine1: 'Historical',
-    resultadosTitleLine2: 'returns',
     resultadosSubtitle: 'Annual returns in USD, net of service fees.',
     resultadosAcumLabel: 'cumulative net, Jun 2022 – Nov 2026',
     resultadosPromedioLabel: 'net annual average 2023–2025',
@@ -262,15 +252,7 @@ const translations = {
     ctaQuieroInvertir: 'I want to invest',
     ctaWhatsApp: 'Ask us on WhatsApp',
 
-    // Inversión
-    chipSinMinimo: 'No minimum deposit',
-    chipSinCosto: 'No cost for deposits or withdrawals',
-    ingresoTitle: 'Capital deposits',
-    ingresoDesc:
-      'Capital can be deposited in ARS, USD, USDT, USDC or through international bank transfers under SWIFT and IBAN standards. All contributions are credited in USD within the operating structure.',
-    comisionTitle: 'Service fee',
-    comisionIntro:
-      'The fee depends on the account size and is calculated only on new positive returns.',
+    // Inversión: tarjetas de comisión
     cuentaInversor: 'Investor Account',
     cuentaInversorRango: 'Up to USD 25,000',
     cuentaCore: 'Core Account',
@@ -278,47 +260,11 @@ const translations = {
     cuentaGold: 'Gold Account',
     cuentaGoldRango: 'Over USD 50,000',
     cuentaNota: 'on new positive returns',
-    comisionFootnote:
-      'The fee is settled quarterly or upon a withdrawal. It is charged only on new returns: if there is no gain in the period, no fee is charged.',
 
     // Textos de secciones (Proceso, Inversión, Transparencia, footer)
-    procTitle1: 'Return generation',
-    procDesc1:
-      'Winbit trades futures contracts in international markets with the goal of generating USD returns on the managed capital. Trading follows a previously defined strategy, applied under technical criteria and focused on achieving consistent results over time.',
-    procTitle2: 'Capital management',
-    procDesc2:
-      'The investor contributes capital to a personal Winbit account and our team integrates it into daily trading. Management follows a strategy with positive statistical evidence, aimed at sustained growth within a risk-control framework.',
-    procTitle3: 'Investment availability',
-    procDesc3:
-      'Managed capital remains available to the investor at all times. The structure allows withdrawal requests with no mandatory holding periods, maintaining liquidity while the money continues to be managed within the trading strategy.',
-    procTitle4: 'Results tracking',
-    procDesc4:
-      'Each user can view the evolution of their investment from the platform, with periodic updates based on trading results. This allows clear and continuous follow-up of performance.',
-    inversionSubtitle: 'A structure designed to allow flexibility and permanent access to capital.',
-    invTitle2: 'Access and monitoring',
-    invDesc2:
-      'Each investor has a personal app with daily balance updates at the close of the North American futures market (19:00 UTC-3). Managed capital is shown in USD and the information reflects the consolidated result of daily trading.',
-    invTitle3: 'Liquidity and withdrawals',
-    invDesc3:
-      'Deposits and withdrawals can be requested with no contractual holding restrictions. Requests are usually processed within 24 business hours, with documentary confirmation of the transaction.',
-    invTitle4: 'Contractual relationship',
-    invDesc4:
-      'The relationship is formalized through a digital contract between the parties, with electronic signature and legal-documentary support for every transaction.',
     taglineL1: 'Capital',
     taglineL2: 'in motion,',
     taglineL3: 'with criteria',
-    transTitle1: 'Operating record',
-    transDesc1:
-      'Every trade is recorded with date, instrument and result. The investor has access to the consolidated trading history.',
-    transTitle2: 'Periodic reports',
-    transDesc2:
-      'Monthly reports with period performance details are issued, available to each user within their personal platform.',
-    transTitle3: 'Documentary confirmations',
-    transDesc3:
-      'Deposits and withdrawals are credited with email receipts and formal documentary support, ensuring full traceability of every movement.',
-    transTitle4: 'Historical access and traceability',
-    transDesc4:
-      'The app updates the balance daily at market close (19:00 UTC-3) and lets you review the complete account movement history.',
     footerName: 'Winbit – Active Management in USD',
     footerCopy: '© 2026 Winbit. All rights reserved.',
 
@@ -375,7 +321,6 @@ const translations = {
       'There is no minimum deposit and no cost for deposits or withdrawals. Winbit charges a fee on new positive returns: 30% on the Investor Account (up to USD 25,000), 25% on the Core Account (USD 25,000 to 50,000) and 20% on the Gold Account (over USD 50,000). It is settled quarterly or upon a withdrawal; if there is no gain in the period, no fee is charged.',
 
     // Contacto
-    contactoTitle: 'Contact',
     contactoEmailLabel: 'Email',
     contactoEmail: 'contacto@winbit.com.ar',
     contactoWhatsAppLabel: 'Direct support WhatsApp',
