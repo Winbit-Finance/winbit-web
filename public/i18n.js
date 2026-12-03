@@ -196,7 +196,6 @@ const translations = {
     footerDisclaimer:
       'Winbit no garantiza resultados. La operatoria en mercados financieros implica riesgos.',
     footerResultados: 'Resultados históricos. No garantizan resultados futuros.',
-    footerResponsable: 'Servicio prestado por [RAZÓN SOCIAL / RESPONSABLE].',
     legalVolver: 'Volver al inicio',
   },
 
@@ -394,7 +393,6 @@ const translations = {
     footerDisclaimer:
       'Winbit does not guarantee results. Trading in financial markets involves risks.',
     footerResultados: 'Historical results. They do not guarantee future results.',
-    footerResponsable: 'Service provided by [LEGAL NAME / RESPONSIBLE PARTY].',
     legalVolver: 'Back to home',
   },
 };
