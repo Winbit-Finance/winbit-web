@@ -1,0 +1,200 @@
+/* Winbit - Pie legal, avisos de riesgo y páginas /terminos y /privacidad.
+   Separado de styles.css para no pisar el rediseño de secciones en paralelo. */
+
+/* ==================== Aviso junto a las cifras de Resultados ==================== */
+.results-summary-note {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: rgba(167, 170, 162, 0.85);
+  text-align: center;
+  margin: calc(var(--spacing-sm) * -0.5) auto var(--spacing-lg);
+  max-width: 600px;
+}
+
+/* ==================== Pie legal ==================== */
+.institutional-line {
+  gap: 8px;
+}
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 10px;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--color-text-dim);
+}
+
+.footer-legal-links a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.footer-legal-links a:hover,
+.footer-legal-links a:focus-visible {
+  color: var(--wb-cream);
+  border-bottom-color: var(--wb-green-2);
+}
+
+.footer-disclaimer,
+.footer-responsable {
+  max-width: 640px;
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: rgba(167, 170, 162, 0.8);
+  letter-spacing: 0.02em;
+}
+
+.footer-disclaimer span + span::before {
+  content: ' ';
+}
+
+/* ==================== Páginas legales ==================== */
+.legal-page {
+  background-color: var(--wb-carbon);
+}
+
+/* En la landing el logo del header aparece recién con el scroll (el del Hero
+   ya está a la vista); en las páginas legales no hay Hero, así que va siempre. */
+.legal-page .logo-link {
+  display: flex;
+}
+
+.legal-page .header {
+  background-color: rgba(13, 15, 14, 0.96);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.legal-main {
+  padding: calc(var(--header-height) + 2.5rem) 0 var(--spacing-xl);
+}
+
+.legal-container {
+  max-width: 760px;
+}
+
+.legal-back {
+  display: inline-block;
+  margin-bottom: var(--spacing-md);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+
+.legal-back::before {
+  content: '← ';
+}
+
+.legal-back:hover {
+  color: var(--wb-cream);
+}
+
+.legal-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--wb-cream);
+  margin-bottom: 0.6rem;
+}
+
+.legal-updated,
+.legal-note {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.legal-note {
+  margin-top: 0.4rem;
+  font-style: italic;
+}
+
+.legal-article section {
+  margin-top: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-border);
+}
+
+.legal-article h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  color: var(--wb-green-2);
+  margin-bottom: 0.6rem;
+}
+
+.legal-article p,
+.legal-article li {
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.legal-article p + p {
+  margin-top: 0.75rem;
+}
+
+.legal-article ul {
+  padding-left: 1.1rem;
+  list-style: disc;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.legal-article small {
+  display: block;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.legal-article strong {
+  color: var(--wb-cream);
+  font-weight: 600;
+}
+
+.legal-article a {
+  color: var(--wb-green-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-placeholder {
+  background: rgba(201, 108, 103, 0.18);
+  color: var(--wb-cream);
+  outline: 1px dashed var(--wb-negative);
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+/* Un solo idioma visible: i18n.js pone lang="es" o lang="en" en <html>. */
+html[lang='en'] [data-lang-block='es'],
+html:not([lang='en']) [data-lang-block='en'] {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .legal-main {
+    padding-top: calc(var(--header-height) + 1.25rem);
+  }
+
+  .legal-article p,
+  .legal-article li {
+    font-size: 0.93rem;
+  }
+
+  .footer-disclaimer,
+  .footer-responsable {
+    font-size: 0.68rem;
+  }
+}

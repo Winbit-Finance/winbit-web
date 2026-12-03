@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+import { fileURLToPath } from 'node:url';
 
 export default defineConfig({
   // Important: the app is served under the /app route (BrowserRouter basename),
@@ -102,6 +103,17 @@ export default defineConfig({
         'src/main.jsx', // Entry point; tested via App integration
         'src/services/firebase.js', // Firebase SDK init; tested via integration
       ],
+    },
+  },
+  // Páginas estáticas: la landing y las legales (/terminos y /privacidad).
+  // Cada una sale como <carpeta>/index.html, que Vercel sirve en /terminos.
+  build: {
+    rollupOptions: {
+      input: {
+        main: fileURLToPath(new URL('./index.html', import.meta.url)),
+        terminos: fileURLToPath(new URL('./terminos/index.html', import.meta.url)),
+        privacidad: fileURLToPath(new URL('./privacidad/index.html', import.meta.url)),
+      },
     },
   },
 });
