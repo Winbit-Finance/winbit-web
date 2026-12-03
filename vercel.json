@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "winbit.com.ar" }],
+      "destination": "https://www.winbit.com.ar/:path*",
+      "permanent": true
+    }
+  ]
+}
