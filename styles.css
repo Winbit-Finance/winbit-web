@@ -185,32 +185,6 @@ img {
   color: var(--wb-ink-muted);
 }
 
-.section-cream .step-card {
-  border-bottom-color: var(--wb-ink-border);
-}
-
-.section-cream .step-body {
-  border-left-color: rgba(57, 131, 109, 0.35);
-}
-
-.section-cream .step-card:hover .step-body {
-  border-left-color: var(--wb-green);
-}
-
-.section-cream .step-icon {
-  border-color: rgba(57, 131, 109, 0.4);
-  background-color: rgba(57, 131, 109, 0.08);
-  color: var(--wb-green);
-}
-
-.section-cream .step-title-accent {
-  color: var(--wb-ink);
-}
-
-.section-cream .step-desc {
-  color: var(--wb-ink-muted);
-}
-
 .section-cream .faq-item {
   border-color: var(--wb-ink-border);
 }
@@ -308,14 +282,15 @@ img {
   -webkit-text-fill-color: var(--wb-cream) !important;
 }
 
-/* Filete difuminado bajo el título (fade a los dos lados) */
+/* Acento bajo el título: barra corta en verde de marca (sobria, sin fade) */
 .section-title::after {
   content: '';
   display: block;
-  width: min(420px, calc(100% + 70px));
-  height: 1px;
+  width: 56px;
+  height: 3px;
   margin-top: 18px;
-  background: linear-gradient(to right, transparent, rgba(71, 151, 133, 0.52), transparent);
+  border-radius: 2px;
+  background: var(--wb-green-2);
   position: absolute;
   left: 0;
 }
@@ -334,22 +309,6 @@ img {
   transform: translateX(-50%);
 }
 
-/* Título de Resultados en dos líneas / dos tonos, al estilo de los
-   documentos de referencia (mismo texto, sin cambios, solo partido en
-   dos spans para el efecto tipográfico). */
-.results-title {
-  text-align: center;
-}
-
-.results-title-line {
-  display: block;
-}
-
-.results-title-accent {
-  color: var(--wb-green-2) !important;
-  -webkit-text-fill-color: var(--wb-green-2) !important;
-}
-
 /* Subtítulo de sección: redonda (sin itálica), tono apagado y medida de
    lectura acotada, para que acompañe al título sin competir con él. */
 .section-subtitle {
@@ -360,29 +319,6 @@ img {
   margin-top: 25px;
   max-width: 46rem;
   display: block;
-}
-
-/* Encabezado partido (Proceso): título a la izquierda y bajada a la derecha
-   en pantallas anchas; en mobile se apilan como siempre. */
-@media (min-width: 900px) {
-  .section-header.header-split {
-    flex-direction: row;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: clamp(32px, 6vw, 96px);
-  }
-
-  .section-header.header-split .section-title {
-    margin-bottom: 0;
-    flex-shrink: 0;
-  }
-
-  .section-header.header-split .section-subtitle {
-    margin-top: 0;
-    max-width: 34rem;
-    padding-left: 24px;
-    border-left: 1px solid rgba(57, 131, 109, 0.4);
-  }
 }
 
 .section-header.header-right .section-subtitle {
@@ -888,118 +824,15 @@ img {
   }
 }
 
-/* ==================== Process Steps ==================== */
-.steps-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 32px;
-}
-
-/* ==================== Proceso: línea de tiempo numerada ==================== */
-/* Cuatro pasos en vertical, numerados (contador CSS sobre el <ol>), unidos
-   por un filete verde. En desktop el título queda en su propia columna y la
-   descripción al lado, para leerse como un recorrido y no como tarjetas. */
-.process-timeline {
-  position: relative;
-  counter-reset: process-step;
-  max-width: 980px;
-}
-
-/* Filete que une cada número con el siguiente (no pasa del último). */
-.process-step:not(:last-child)::after {
-  content: '';
-  position: absolute;
-  left: 23px;
-  top: 48px;
-  bottom: 0;
-  width: 1px;
-  background: rgba(57, 131, 109, 0.35);
-}
-
-.process-step {
-  counter-increment: process-step;
-  position: relative;
-  display: grid;
-  grid-template-columns: 48px minmax(0, 1fr);
-  column-gap: 28px;
-  row-gap: 8px;
-  padding-bottom: 44px;
-}
-
-.process-step:last-child {
-  padding-bottom: 0;
-}
-
-.process-step::before {
-  content: counter(process-step, decimal-leading-zero);
-  grid-row: 1 / span 2;
-  position: relative;
-  z-index: 1;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  border: 1px solid var(--wb-green);
-  background: var(--wb-cream);
-  color: var(--wb-green);
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition:
-    background-color var(--transition-base),
-    color var(--transition-base);
-}
-
-.process-step:hover::before {
-  background: var(--wb-green);
-  color: var(--wb-cream);
-}
-
-.process-step-title {
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 600;
-  line-height: 1.25;
-  letter-spacing: 0.01em;
-  color: var(--wb-ink);
-  padding-top: 11px;
-}
-
-.process-step-desc {
-  font-size: 0.98rem;
-  line-height: 1.7;
-  color: var(--wb-ink-muted);
-  max-width: 62ch;
-}
-
-@media (min-width: 900px) {
-  .process-step {
-    grid-template-columns: 48px minmax(200px, 280px) minmax(0, 1fr);
-    column-gap: 40px;
-  }
-
-  .process-step::before {
-    grid-row: auto;
-  }
-
-  .process-step-desc {
-    padding-top: 12px;
-  }
-}
-
-/* Comisión por tipo de cuenta: encabezado + 3 tarjetas + nota de liquidación */
+/* Comisión por tipo de cuenta: encabezado (mismo formato que los bloques de
+   producto) + 3 tarjetas. */
 .comision-block {
   max-width: 980px;
-  margin: var(--spacing-lg) auto 0;
+  margin: clamp(4rem, 8vw, 6rem) auto 0;
 }
 
 .comision-head {
-  max-width: 600px;
-  margin: 0 auto;
-  border-bottom: none;
+  margin-bottom: var(--spacing-md);
 }
 
 .account-grid {
@@ -1064,43 +897,98 @@ img {
   color: rgba(236, 228, 213, 0.6);
 }
 
-.comision-footnote {
-  max-width: 720px;
-  margin: var(--spacing-md) auto 0;
-  text-align: center;
-  font-size: 0.85rem;
-  line-height: 1.6;
-  color: rgba(236, 228, 213, 0.72);
-  text-shadow:
-    0 0 6px rgba(13, 15, 14, 0.85),
-    0 0 3px rgba(13, 15, 14, 0.9);
+/* Ejemplo numérico de la comisión: 4 pasos en fila (columna en el celular). */
+.comision-ejemplo {
+  margin-top: var(--spacing-md);
+  padding: 22px 20px;
+  border: 1px dashed var(--color-border-accent);
+  border-radius: 10px;
+  background: var(--color-accent-dim);
 }
 
-/* Chips destacados: sin monto mínimo / sin costo de depósitos ni retiros */
-.benefit-chips {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin: 0 auto var(--spacing-lg);
-}
-
-.benefit-chip {
-  font-size: 0.85rem;
+.comision-ejemplo-title {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--wb-cream);
-  padding: 9px 18px;
-  border: 1px solid var(--color-border-accent);
-  border-radius: 999px;
-  background: rgba(71, 151, 133, 0.12);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--wb-green-2);
+  margin-bottom: 14px;
 }
 
-.benefit-chip::before {
-  content: '\2713';
-  color: var(--wb-green-2);
-  margin-right: 8px;
+.ejemplo-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.ejemplo-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ejemplo-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.4vw, 1.9rem);
   font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-white);
+}
+
+.ejemplo-label {
+  font-size: 0.85rem;
+  color: rgba(236, 228, 213, 0.68);
+}
+
+.ejemplo-step.is-result .ejemplo-value {
+  color: var(--wb-green-2);
+}
+
+@media (min-width: 768px) {
+  .ejemplo-steps {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 48px;
+  }
+
+  .ejemplo-step:not(:last-child)::after {
+    content: '→';
+    position: absolute;
+    right: -34px;
+    top: 0.2em;
+    font-size: 1.2rem;
+    color: var(--wb-green-2);
+  }
+}
+
+/* Recurso interno de cada tarjeta: entramado en la esquina y una barra que
+   muestra el reparto de la rentabilidad nueva (lo que queda para el
+   inversor y la comisión). */
+.account-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.account-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 70%;
+  height: 70%;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(71, 151, 133, 0.38) 1px, transparent 1.6px);
+  background-size: 7px 7px;
+  -webkit-mask-image: radial-gradient(circle at 100% 0%, #000 0%, transparent 70%);
+  mask-image: radial-gradient(circle at 100% 0%, #000 0%, transparent 70%);
+}
+
+.account-card > * {
+  position: relative;
 }
 
 /* CTA intermedio (WhatsApp) al final de Resultados y Transparencia */
@@ -1130,76 +1018,6 @@ img {
   transform: translateX(3px);
 }
 
-.step-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 18px;
-  padding: 24px 0;
-  border-bottom: 1px solid rgba(71, 151, 133, 0.18);
-  transition: opacity var(--transition-base);
-  position: relative;
-}
-
-.steps-grid .step-card:last-child {
-  border-bottom: none;
-}
-
-/* Íconos en fondo oscuro (p. ej. Inversión): tono crema apagado, no verde
-   brillante — el verde saturado queda reservado para fondo crema. */
-.section-dark .step-icon {
-  border-color: rgba(236, 228, 213, 0.18);
-  background-color: rgba(236, 228, 213, 0.05);
-  color: rgba(236, 228, 213, 0.62);
-}
-
-.step-icon {
-  flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid var(--color-border-accent);
-  background-color: rgba(71, 151, 133, 0.1);
-  color: var(--color-accent);
-}
-
-.step-icon svg {
-  width: 22px;
-  height: 22px;
-}
-
-.step-body {
-  min-width: 0;
-  border-left: 1px solid rgba(71, 151, 133, 0.35);
-  padding-left: 18px;
-  transition: border-color var(--transition-base);
-}
-
-.step-card:hover .step-body {
-  border-left-color: var(--color-accent);
-}
-
-.step-title {
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.3;
-  margin-bottom: 12px;
-  letter-spacing: 0.3px;
-}
-
-.step-title-accent {
-  color: var(--color-accent);
-}
-
-.step-desc {
-  font-size: 14px;
-  color: rgba(255, 255, 255, 0.68);
-  line-height: 1.65;
-  text-align: left;
-}
-
 /* ==================== Investment ==================== */
 #inversion {
   overflow: hidden;
@@ -1223,11 +1041,12 @@ img {
   opacity: 0.4;
 }
 
-/* "Relación contractual" y "Comisión del servicio" caen justo sobre la
-   fachada del edificio (desktop y mobile por igual); halo oscuro para que
-   el texto se lea sin importar qué tan clara quede esa zona de la foto. */
-#inversion .step-title,
-#inversion .step-desc {
+/* La comisión y la lista de datos caen sobre la fachada del edificio
+   (desktop y mobile por igual); halo oscuro para que el texto se lea sin
+   importar qué tan clara quede esa zona de la foto. */
+#inversion .fact-label,
+#inversion .comision-head .product-title,
+#inversion .comision-head .product-desc {
   text-shadow:
     0 0 6px rgba(13, 15, 14, 0.85),
     0 0 3px rgba(13, 15, 14, 0.9);
@@ -1243,101 +1062,6 @@ img {
 #inversion .container {
   position: relative;
   z-index: 1;
-}
-
-/* Inversión en dos columnas (desktop): a la izquierda el encabezado y el
-   destacado de beneficios (fijo mientras se recorre la lista); a la derecha
-   las cuatro condiciones como lista con filetes. La comisión ocupa todo el
-   ancho debajo. En mobile y tablet se apila en ese mismo orden. */
-#inversion .steps-grid {
-  grid-template-columns: 1fr;
-  gap: 0;
-  border-top: 1px solid rgba(236, 228, 213, 0.14);
-}
-
-#inversion .steps-grid .step-card {
-  padding: 26px 0;
-  border-bottom: 1px solid rgba(236, 228, 213, 0.14);
-}
-
-#inversion .step-body {
-  border-left: none;
-  padding-left: 0;
-}
-
-#inversion .comision-head .step-body {
-  border-left: 1px solid rgba(71, 151, 133, 0.35);
-  padding-left: 18px;
-}
-
-#inversion .step-title {
-  font-family: var(--font-display);
-  font-size: 1.3rem;
-  margin-bottom: 8px;
-}
-
-#inversion .step-desc {
-  font-size: 15px;
-}
-
-#inversion .inversion-intro .section-header {
-  margin-bottom: 1.75rem;
-}
-
-/* Destacado: los dos beneficios, en un panel con filete verde. */
-#inversion .benefit-chips {
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0;
-  margin: 0 0 var(--spacing-lg);
-  padding: 8px 24px;
-  border: 1px solid rgba(71, 151, 133, 0.32);
-  border-left: 3px solid var(--wb-green-2);
-  border-radius: 2px 10px 10px 2px;
-  background: rgba(71, 151, 133, 0.08);
-}
-
-#inversion .benefit-chip {
-  padding: 14px 0;
-  border: none;
-  border-radius: 0;
-  background: none;
-  font-size: 1rem;
-  font-weight: 500;
-  letter-spacing: 0.01em;
-}
-
-#inversion .benefit-chip + .benefit-chip {
-  border-top: 1px solid rgba(236, 228, 213, 0.1);
-}
-
-@media (min-width: 1024px) {
-  #inversion .container {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    column-gap: clamp(48px, 6vw, 96px);
-    align-items: start;
-  }
-
-  #inversion .benefit-chips {
-    margin-bottom: 0;
-  }
-
-  #inversion .steps-grid {
-    max-width: none;
-    margin: 0;
-  }
-
-  #inversion .comision-block {
-    grid-column: 1 / -1;
-    margin-top: clamp(4rem, 7vw, 5.5rem);
-  }
-
-  /* La plataforma del inversor ocupa todo el ancho, debajo de las condiciones. */
-  #inversion .product-block {
-    grid-column: 1 / -1;
-    margin-top: clamp(4rem, 7vw, 5.5rem);
-  }
 }
 
 /* Tagline decorativo, esquina inferior derecha (referencia GPT). */
@@ -1412,117 +1136,14 @@ img {
   padding-top: 8px;
 }
 
-/* ==================== Transparencia: tabla de garantías ==================== */
-/* Se lee como una ficha: una fila por punto, con filetes finos, ícono chico
-   sin círculo, el título en una columna y la explicación en la otra. */
+/* ==================== Transparencia ==================== */
 .transparency-content {
   max-width: 1040px;
   margin: 0 auto;
 }
 
-.transparency-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  margin-bottom: var(--spacing-lg);
-  border-top: 1px solid var(--wb-ink);
-}
-
-.transparency-item {
-  display: grid;
-  grid-template-columns: 24px minmax(0, 1fr);
-  column-gap: 16px;
-  align-items: start;
-  padding: 22px 0;
-  border-bottom: 1px solid var(--wb-ink-border);
-  position: relative;
-  transition: background-color var(--transition-base);
-}
-
-.transparency-item .step-icon {
-  width: 24px;
-  height: 24px;
-  border: none;
-  border-radius: 0;
-  background: none;
-  margin-top: 1px;
-}
-
-.transparency-item .step-icon svg {
-  width: 22px;
-  height: 22px;
-}
-
-.transparency-body {
-  min-width: 0;
-  display: grid;
-  gap: 6px;
-}
-
-.transparency-item-title {
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: 0.01em;
-  color: var(--wb-cream);
-}
-
-.transparency-item-desc {
-  font-size: 0.96rem;
-  color: rgba(236, 228, 213, 0.7);
-  line-height: 1.65;
-  text-align: left;
-  max-width: 62ch;
-}
-
-@media (min-width: 900px) {
-  .transparency-item {
-    padding: 26px 12px;
-    column-gap: 20px;
-  }
-
-  .transparency-body {
-    grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
-    column-gap: 48px;
-    align-items: baseline;
-  }
-
-  .section-cream .transparency-item:hover {
-    background-color: rgba(57, 131, 109, 0.06);
-  }
-}
-
-/* Cierre como cita destacada, no como nota en itálica. */
-.transparency-closing {
-  font-family: var(--font-display);
-  font-size: clamp(1.1rem, 1.8vw, 1.3rem);
-  font-weight: 500;
-  line-height: 1.5;
-  color: rgba(236, 228, 213, 0.85);
-  max-width: 48rem;
-  margin: var(--spacing-md) 0 0;
-  padding-left: 20px;
-  border-left: 3px solid var(--wb-green-2);
-}
-
 .transparency-content .section-cta {
   justify-content: flex-start;
-}
-
-.section-cream .transparency-item .step-icon {
-  color: var(--wb-green);
-}
-
-.section-cream .transparency-item-title {
-  color: var(--wb-ink);
-}
-
-.section-cream .transparency-item-desc {
-  color: var(--wb-ink-muted);
-}
-
-.section-cream .transparency-closing {
-  color: var(--wb-ink-muted);
 }
 
 /* ==================== Resultados Históricos ==================== */
@@ -1530,7 +1151,8 @@ img {
 /* Panel resumen con las cifras del track record (cierre nov 2026: +143,8%
    acumulado / ≈20% promedio anual / ≈1,7% media mensual / 43 de 54 meses
    positivos). Las cifras van en verde de marca y en la tipografía de marca
-   (IBM Plex Sans Condensed), sin el punteado anterior, que se leía mal. */
+   (IBM Plex Sans Condensed), con el entramado sobre el verde lleno (antes
+   eran solo puntos y se leían mal). */
 .results-summary {
   position: relative;
   max-width: 900px;
@@ -1729,10 +1351,57 @@ img {
   border-top: 1px solid var(--color-border);
 }
 
-/* La bajada de Resultados queda en gris: no compite con las cifras. */
-#resultados .section-subtitle {
+/* Encabezado de Resultados centrado; la bajada queda en gris para no
+   competir con las cifras. */
+#resultados .section-header {
+  align-items: center;
+}
+
+#resultados .section-headline {
+  max-width: 30ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#resultados .lead-desc {
   color: var(--wb-gray);
-  margin-bottom: 0;
+  margin: 0 auto 0.5rem;
+}
+
+/* Entramado de puntos de fondo, muy tenue, detrás del panel y de los
+   rendimientos anuales (se desvanece hacia los bordes). */
+.results-summary::before,
+.results-grid::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  background-image: radial-gradient(circle, rgba(71, 151, 133, 0.32) 1px, transparent 1.6px);
+  background-size: 7px 7px;
+  -webkit-mask-image: radial-gradient(ellipse 60% 60% at 50% 50%, #000 0%, transparent 100%);
+  mask-image: radial-gradient(ellipse 60% 60% at 50% 50%, #000 0%, transparent 100%);
+}
+
+.results-summary::before {
+  inset: 0;
+}
+
+.results-grid {
+  position: relative;
+}
+
+.results-grid::before {
+  left: 50%;
+  top: 50%;
+  width: min(100%, 820px);
+  height: 190%;
+  transform: translate(-50%, -50%);
+}
+
+.results-summary-stats,
+.results-grid > * {
+  position: relative;
+  z-index: 1;
 }
 
 /* ==================== FAQ ==================== */
@@ -1795,12 +1464,6 @@ img {
 }
 
 /* ==================== Contact ==================== */
-.contact-content {
-  max-width: 980px;
-  margin: 0 auto;
-  text-align: left;
-}
-
 #contacto {
   position: relative;
   overflow: hidden;
@@ -1849,91 +1512,75 @@ img {
   }
 }
 
-#contacto .section-header {
-  margin-bottom: clamp(2rem, 4vw, 3rem);
-}
-
-#contacto .section-title {
-  font-size: clamp(2.8rem, 5.3vw, 4.2rem);
-  letter-spacing: 0.06em;
-}
-
-.contact-methods {
-  display: flex;
+/* Contacto: mismo formato que el resto (etiqueta + titular + párrafo) y, al
+   lado, dos fichas para escribir; WhatsApp primero, destacado. */
+.contact-block {
   align-items: center;
-  justify-content: center;
-  gap: clamp(1.5rem, 5vw, 3.5rem);
-  flex-wrap: wrap;
 }
 
-.contact-divider {
-  width: 1px;
-  height: 90px;
-  background: rgba(236, 228, 213, 0.14);
-  align-self: center;
-  flex-shrink: 0;
+.contact-cards {
+  display: grid;
+  gap: 14px;
 }
 
-@media (max-width: 480px) {
-  .contact-divider {
-    display: none;
-  }
-}
-
-.contact-item {
-  display: flex;
-  flex-direction: column;
+.contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 16px;
+  row-gap: 6px;
   align-items: center;
-  text-align: center;
-  gap: 0.9rem;
-  background: transparent;
-  border: none;
-  padding: 0;
-  position: relative;
-}
-
-.contact-item:hover .contact-icon {
-  border-color: var(--wb-green-2);
-  background-color: rgba(71, 151, 133, 0.08);
-}
-
-.contact-icon {
-  flex-shrink: 0;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--wb-green-2);
-  border: 1px solid rgba(71, 151, 133, 0.4);
-  background: transparent;
+  padding: 22px 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(236, 228, 213, 0.12);
+  background: rgba(236, 228, 213, 0.03);
+  text-decoration: none;
   transition:
+    transform var(--transition-base),
     border-color var(--transition-base),
     background-color var(--transition-base);
 }
 
-.contact-icon svg {
-  width: 22px;
-  height: 22px;
+.contact-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(71, 151, 133, 0.6);
+  background-color: rgba(71, 151, 133, 0.08);
 }
 
-.contact-copy {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.4rem;
-  min-width: 0;
+.contact-card--primary {
+  border-color: rgba(71, 151, 133, 0.45);
+  background: linear-gradient(135deg, rgba(71, 151, 133, 0.16), rgba(71, 151, 133, 0.04));
 }
 
-/* Filete difuminado bajo el valor — misma estética que el resto del sitio
-   (fade a los dos lados), en vez de una línea sólida. */
-.contact-underline {
-  display: block;
-  width: 44px;
-  height: 1px;
-  margin-top: 0.4rem;
-  background: linear-gradient(to right, transparent, rgba(71, 151, 133, 0.7), transparent);
+.contact-card-label {
+  grid-column: 1;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--wb-green-2);
+}
+
+.contact-card-value {
+  grid-column: 1;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--wb-cream);
+  overflow-wrap: anywhere;
+}
+
+.contact-card-arrow {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  font-size: 1.4rem;
+  color: var(--wb-green-2);
+  transition: transform var(--transition-fast);
+}
+
+.contact-card:hover .contact-card-arrow {
+  transform: translateX(4px);
 }
 
 .contact-label {
@@ -2316,11 +1963,7 @@ body.menu-open .header {
     margin-top: 12px;
   }
 
-  .transparency-closing {
-    font-size: 1.02rem;
-  }
-
-  #resultados .section-subtitle {
+  #resultados .lead-desc {
     margin-bottom: 0.75rem;
   }
 
@@ -2345,80 +1988,26 @@ body.menu-open .header {
     transform: none;
   }
 
-  .section-title::after {
-    width: 100%;
-  }
-
   /* 4. TARJETAS / BLOQUES */
-  .steps-grid,
   .results-grid {
     gap: 16px; /* Separación vertical menor entre cards */
   }
 
-  .step-card {
-    padding: 18px 0;
+  .section-headline {
+    font-size: 1.75rem;
   }
 
-  .step-title {
-    font-size: 16px;
-    margin-bottom: 6px;
-  }
-
-  .step-desc {
-    font-size: 13.5px;
-    line-height: 1.5;
-  }
-
-  .transparency-item {
-    padding: 18px 0;
-  }
-
-  .transparency-item-title {
-    font-size: 1.08rem;
-  }
-
-  .transparency-item-desc {
-    font-size: 0.9rem;
-    line-height: 1.55;
-  }
-
-  .process-step {
-    grid-template-columns: 40px minmax(0, 1fr);
-    column-gap: 18px;
-    padding-bottom: 32px;
-  }
-
-  .process-step::before {
-    width: 40px;
-    height: 40px;
-    font-size: 0.9rem;
-  }
-
-  .process-step:not(:last-child)::after {
-    left: 19px;
-    top: 40px;
-  }
-
-  .process-step-title {
-    font-size: 1.15rem;
-    padding-top: 8px;
-  }
-
-  .process-step-desc {
-    font-size: 0.9rem;
+  .lead-desc {
+    font-size: 0.95rem;
     line-height: 1.6;
   }
 
-  #inversion .step-title {
-    font-size: 1.12rem;
+  .fact-value {
+    font-size: 1.6rem;
   }
 
-  #inversion .step-desc {
-    font-size: 14px;
-  }
-
-  #inversion .benefit-chip {
-    font-size: 0.95rem;
+  .fact-label {
+    font-size: 0.9rem;
   }
 
   .investment-content {
@@ -2460,12 +2049,6 @@ body.menu-open .header {
 
   .institutional-copy {
     font-size: 0.65rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .steps-grid {
-    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -2560,6 +2143,137 @@ body.menu-open .header {
   background-attachment: scroll;
 }
 
+/* ==================== Encabezado de sección (Proceso, Inversión, Transparencia) ==================== */
+/* Mismo lenguaje que los bloques de producto: etiqueta chica arriba, un
+   titular que es una frase, un párrafo corto y, al lado, tres datos
+   concretos (cifra o hecho grande + una línea que lo explica). */
+.lead-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 36px;
+}
+
+.section-header.lead-copy {
+  margin-bottom: 0;
+}
+
+.section-headline {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: 0.005em;
+  color: var(--wb-cream);
+  max-width: 20ch;
+  margin-bottom: 18px;
+}
+
+.section-cream .section-headline {
+  color: var(--wb-ink);
+}
+
+.lead-desc {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: rgba(236, 228, 213, 0.74);
+  max-width: 50ch;
+}
+
+.section-cream .lead-desc {
+  color: var(--wb-ink-muted);
+}
+
+.fact-list {
+  margin: 0;
+  display: grid;
+  gap: clamp(22px, 3vw, 32px);
+}
+
+.fact {
+  display: grid;
+  gap: 4px;
+}
+
+.fact-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 2.6vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: var(--wb-green-2);
+}
+
+.fact-label {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: rgba(236, 228, 213, 0.8);
+  max-width: 42ch;
+}
+
+.fact-note {
+  margin-top: 14px;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: rgba(167, 170, 162, 0.85);
+}
+
+.section-cream .fact-value {
+  color: var(--wb-green);
+}
+
+.section-cream .fact-label {
+  color: var(--wb-ink-muted);
+}
+
+.section-cream .fact-note {
+  color: rgba(20, 20, 15, 0.56);
+}
+
+@media (min-width: 900px) {
+  .lead-block {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 400px);
+    column-gap: 72px;
+    align-items: center;
+  }
+}
+
+/* Palabra destacada del titular: en verde, recta (sin itálica). */
+.section-headline .hl {
+  font-style: normal;
+  white-space: nowrap;
+}
+
+/* ==================== Entramado de marca ==================== */
+/* El punteado (halftone) que tenían las cifras antes, ahora sobre el verde
+   lleno: el número se lee entero y el entramado queda como textura fina.
+   Se usa en las cifras de Resultados, en los datos de cada sección, en los
+   porcentajes de comisión y en la palabra destacada de cada titular. */
+.results-summary-value,
+.result-pct,
+.fact-value,
+.account-fee,
+.section-headline .hl {
+  --tx-ink: var(--wb-green-2);
+  --tx-dot: rgba(11, 13, 12, 0.4);
+  color: var(--tx-ink);
+  background-image:
+    radial-gradient(circle at 1.5px 1.5px, var(--tx-dot) 0.8px, transparent 1.2px),
+    linear-gradient(var(--tx-ink), var(--tx-ink));
+  background-size:
+    3px 3px,
+    100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-cream .fact-value,
+.section-cream .section-headline .hl {
+  --tx-ink: var(--wb-green);
+  --tx-dot: rgba(236, 228, 213, 0.4);
+}
+
 /* ==================== Producto: app del inversor y reporte mensual ==================== */
 /* Capturas de la cuenta DEMO "Inversor Winbit" (cifras de demostración).
    App: dos teléfonos sobrios en Inversión (oscuro). Reporte: dos páginas en
@@ -2571,9 +2285,7 @@ body.menu-open .header {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 32px;
-  margin: var(--spacing-lg) 0 0;
-  padding-top: var(--spacing-lg);
-  border-top: 1px solid rgba(71, 151, 133, 0.18);
+  margin: clamp(4rem, 8vw, 6rem) 0 0;
 }
 
 .product-title {
@@ -2674,9 +2386,6 @@ body.menu-open .header {
 
 /* --- Páginas del reporte --- */
 .product-block--report {
-  border-top: none;
-  margin-top: 0;
-  padding-top: 0;
   margin-bottom: var(--spacing-lg);
 }
 
@@ -2738,13 +2447,7 @@ body.menu-open .header {
 @media (max-width: 767px) {
   .product-block {
     gap: 24px;
-    margin-top: 2.5rem;
-    padding-top: 2.5rem;
-  }
-
-  .product-block--report {
-    margin-top: 0;
-    padding-top: 0;
+    margin-top: 3.5rem;
   }
 
   .phone-frame {
