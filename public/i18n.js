@@ -36,8 +36,7 @@ const translations = {
     contactoKicker: 'Contacto',
     contactoHeadlineA: 'Escribinos y ',
     contactoHeadlineB: 'te contamos cómo funciona',
-    contactoDesc:
-      'Por WhatsApp o por correo. Respondemos dentro de las 24 horas hábiles.',
+    contactoDesc: 'Por WhatsApp o por correo. Respondemos dentro de las 24 horas hábiles.',
     procesoDesc:
       'Tu capital se suma a nuestra operatoria diaria en contratos de futuros de mercados internacionales. Seguimos una estrategia con evidencia estadística positiva y cuidamos el riesgo primero, buscando una rentabilidad consistente en USD para tus ahorros.',
     procesoFact1Value: '43 de 54',
@@ -211,8 +210,7 @@ const translations = {
     contactoKicker: 'Contact',
     contactoHeadlineA: 'Write to us and ',
     contactoHeadlineB: "we'll show you how it works",
-    contactoDesc:
-      'On WhatsApp or by email. We reply within 24 business hours.',
+    contactoDesc: 'On WhatsApp or by email. We reply within 24 business hours.',
     procesoDesc:
       'Your capital joins our daily trading in futures contracts on international markets. We follow a strategy with positive statistical evidence and put risk control first, seeking consistent USD returns on your savings.',
     procesoFact1Value: '43 of 54',
