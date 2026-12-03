@@ -63,6 +63,7 @@ const translations = {
     resultadosMesesLabel: 'de 54 meses con resultado positivo',
     resultadosDisclaimer:
       'Rendimientos netos de comisiones, Cuenta Inversor (30%). 2022 desde junio; 2026 hasta noviembre. Resultados históricos. No garantizan resultados futuros.',
+    resultadosNota: 'Resultados históricos. No garantizan resultados futuros.',
     ctaQuieroInvertir: 'Quiero invertir',
     ctaWhatsApp: 'Hacé tu consulta por WhatsApp',
 
@@ -160,7 +161,7 @@ const translations = {
     preguntasTitle: 'Preguntas',
     faq1Q: '¿En qué mercados operan?',
     faq1A:
-      'Operamos en el Chicago Mercantile Exchange (CME), el principal mercado de futuros de Estados Unidos. La operatoria se realiza durante la sesión estadounidense. Ejecución directa en el CME (Chicago Mercantile Exchange).',
+      'Operamos en el Chicago Mercantile Exchange (CME), el principal mercado de futuros de Estados Unidos. La operatoria se realiza durante la sesión estadounidense, con ejecución directa en el CME.',
     faq2Q: '¿Cómo funcionan los depósitos?',
     faq2A:
       'Podés depositar mediante métodos acordados previamente, e incluso autogestionar el depósito desde la aplicación. Una vez confirmado, el capital queda operativo.',
@@ -172,7 +173,7 @@ const translations = {
       'Desde tu plataforma privada podés ver tu saldo actualizado, consultar el historial de movimientos, seguir la evolución de tu cuenta y gestionar ingresos o retiros.',
     faq5Q: '¿Cuáles son los riesgos de invertir?',
     faq5A:
-      'La operatoria en futuros implica riesgo de pérdida de capital. No garantizamos resultados. Te recomendamos evaluar tu tolerancia al riesgo antes de invertir.',
+      'La operatoria en futuros implica riesgos: el valor de la inversión puede bajar. Los resultados históricos no garantizan resultados futuros.',
     faq6Q: '¿Cómo me comunico con Winbit?',
     faq6A:
       'Podés contactarnos por correo electrónico o WhatsApp. Respondemos dentro de las 24 horas hábiles.',
@@ -194,6 +195,9 @@ const translations = {
     footerRiesgos: 'Riesgos',
     footerDisclaimer:
       'Winbit no garantiza resultados. La operatoria en mercados financieros implica riesgos.',
+    footerResultados: 'Resultados históricos. No garantizan resultados futuros.',
+    footerResponsable: 'Servicio prestado por [RAZÓN SOCIAL / RESPONSABLE].',
+    legalVolver: 'Volver al inicio',
   },
 
   en: {
@@ -259,6 +263,7 @@ const translations = {
     resultadosMesesLabel: 'of 54 months with a positive result',
     resultadosDisclaimer:
       'Returns net of fees, Investor Account (30%). 2022 from June; 2026 through November. Historical results. They do not guarantee future results.',
+    resultadosNota: 'Historical results. They do not guarantee future results.',
     ctaQuieroInvertir: 'I want to invest',
     ctaWhatsApp: 'Ask us on WhatsApp',
 
@@ -355,7 +360,7 @@ const translations = {
     preguntasTitle: 'FAQ',
     faq1Q: 'What markets do you operate in?',
     faq1A:
-      'We operate on the Chicago Mercantile Exchange (CME), the leading futures market in the United States. Trading takes place during the US session. Direct execution on the CME (Chicago Mercantile Exchange).',
+      'We operate on the Chicago Mercantile Exchange (CME), the leading futures market in the United States. Trading takes place during the US session, with direct execution on the CME.',
     faq2Q: 'How do deposits work?',
     faq2A:
       'You can deposit through previously agreed methods, and even self-manage the deposit from the app. Once confirmed, the capital is available for trading.',
@@ -367,7 +372,7 @@ const translations = {
       'Each investor has access to a private platform where they can view their updated balance, check transaction history, track account performance, and manage deposits or withdrawals.',
     faq5Q: 'What are the risks of investing?',
     faq5A:
-      'Futures trading involves risk of capital loss. We do not guarantee results. Each investor should assess their risk tolerance.',
+      'Futures trading involves risks: the value of your investment can go down. Historical results do not guarantee future results.',
     faq6Q: 'How do I contact Winbit?',
     faq6A: 'You can contact us by email or WhatsApp. We respond within 24 business hours.',
     faq7Q: 'How much does the service cost?',
@@ -388,6 +393,9 @@ const translations = {
     footerRiesgos: 'Risks',
     footerDisclaimer:
       'Winbit does not guarantee results. Trading in financial markets involves risks.',
+    footerResultados: 'Historical results. They do not guarantee future results.',
+    footerResponsable: 'Service provided by [LEGAL NAME / RESPONSIBLE PARTY].',
+    legalVolver: 'Back to home',
   },
 };
 
