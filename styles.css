@@ -1500,14 +1500,14 @@ img {
 .contacto-logo {
   height: 48px;
   width: auto;
-  margin-top: -6.5rem;
+  margin-top: 0;
   margin-bottom: clamp(2.5rem, 6vw, 4rem);
 }
 
 @media (max-width: 767px) {
   .contacto-logo {
     height: 40px;
-    margin-top: -2.75rem;
+    margin-top: 0;
     margin-bottom: 2rem;
   }
 }
@@ -1613,7 +1613,7 @@ img {
 .institutional-name {
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--color-text-muted);
+  color: var(--wb-green-2);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -2249,6 +2249,7 @@ body.menu-open .header {
    lleno: el número se lee entero y el entramado queda como textura fina.
    Se usa en las cifras de Resultados, en los datos de cada sección, en los
    porcentajes de comisión y en la palabra destacada de cada titular. */
+.investment-tagline-line--hl,
 .results-summary-value,
 .result-pct,
 .fact-value,
@@ -2467,4 +2468,152 @@ body.menu-open .header {
     font-size: 0.68rem;
     letter-spacing: 0.1em;
   }
+}
+
+/* Cifra fuerte de Cómo funciona (pedido de Federico, 11/12/2026): +21,9%
+   anual compuesto neto jun 2022 – nov 2026, se muestra como +20%. */
+.proceso-stat {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin: 2rem 0 0;
+}
+
+.proceso-stat-value {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(4rem, 8vw, 6.2rem);
+  line-height: 1;
+  --tx-ink: var(--wb-green);
+  --tx-dot: rgba(236, 228, 213, 0.4);
+  color: var(--tx-ink);
+  background-image:
+    radial-gradient(circle at 1.5px 1.5px, var(--tx-dot) 0.8px, transparent 1.2px),
+    linear-gradient(var(--tx-ink), var(--tx-ink));
+  background-size:
+    3px 3px,
+    100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.proceso-stat-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--wb-ink);
+  line-height: 1.4;
+  max-width: 240px;
+}
+
+/* 'con criterio' del tagline de Inversión, más visible que las otras líneas */
+.investment-tagline-line--hl {
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* ==================== Preguntas: nueva estética (11/12/2026) ==================== */
+/* Dos columnas en escritorio: a la izquierda el título (queda fijo
+   mientras se recorren las preguntas); a la derecha las
+   preguntas como tarjetas numeradas. En celular, una columna. */
+.faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+}
+
+@media (min-width: 992px) {
+  .faq-layout {
+    grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+    column-gap: 72px;
+    align-items: start;
+  }
+  .faq-aside {
+    position: sticky;
+    top: 120px;
+  }
+}
+
+.faq-aside .section-header {
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 991px) {
+  .faq-aside {
+    display: contents;
+  }
+  .faq-aside .section-header {
+    order: 0;
+  }
+  .faq-container {
+    order: 1;
+  }
+}
+
+#preguntas .faq-container {
+  max-width: none;
+  margin: 0;
+  counter-reset: faq;
+  display: grid;
+  gap: 12px;
+}
+
+#preguntas .faq-item {
+  counter-increment: faq;
+  border: 1px solid var(--wb-ink-border);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.45);
+  padding: 0 22px;
+  transition:
+    border-color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+#preguntas .faq-item:hover,
+#preguntas .faq-item.active {
+  border-color: rgba(57, 131, 109, 0.45);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+#preguntas .faq-question {
+  gap: 16px;
+  font-size: 1.02rem;
+  font-weight: 600;
+}
+
+#preguntas .faq-question > span {
+  flex: 1;
+}
+
+#preguntas .faq-question::before {
+  content: counter(faq, decimal-leading-zero);
+  flex-shrink: 0;
+  min-width: 2.2em;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  --tx-ink: var(--wb-green);
+  --tx-dot: rgba(236, 228, 213, 0.4);
+  color: var(--tx-ink);
+  background-image:
+    radial-gradient(circle at 1.5px 1.5px, var(--tx-dot) 0.8px, transparent 1.2px),
+    linear-gradient(var(--tx-ink), var(--tx-ink));
+  background-size:
+    3px 3px,
+    100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#preguntas .faq-answer p {
+  padding-left: calc(2.2 * 1.15rem + 16px);
+}
+
+/* Cómo funciona, paso 3: la frase sola, grande y en verde (Federico, 11/12) */
+.fact--claim .fact-value {
+  font-size: clamp(1.9rem, 3vw, 2.4rem);
+  line-height: 1.12;
+  max-width: 19ch;
 }
