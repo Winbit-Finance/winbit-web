@@ -26,7 +26,7 @@ const translations = {
     procesoHeadlineA: 'Así trabaja ',
     procesoHeadlineB: 'tu capital',
     procesoHeadlineC: ' en Winbit',
-    inversionHeadlineA: 'Tus ahorros en USD, ',
+    inversionHeadlineA: 'Tu capital en USD, ',
     inversionHeadlineB: 'disponibles',
     inversionHeadlineC: ' cuando los necesitás',
     transparenciaHeadlineA: 'Todo lo que pasa con tu capital queda ',
@@ -39,7 +39,7 @@ const translations = {
     contactoHeadlineB: 'te contamos cómo funciona',
     contactoDesc: 'Por WhatsApp o por correo. Respondemos dentro de las 24 horas hábiles.',
     procesoDesc:
-      'Depositás tus ahorros y quedan en tu cuenta, siempre en dólares. Nosotros los gestionamos para que crezcan: una operación por jornada en contratos de futuros del mercado de Chicago (CME), con el riesgo definido antes de entrar. El resultado de cada operación se refleja en tu capital, y lo ves todos los días a las 19 h en la aplicación.',
+      'Depositás tu capital y queda en tu cuenta, siempre en dólares. Nosotros lo gestionamos para que crezca: una operación por jornada en contratos de futuros del mercado de Chicago (CME), con el riesgo definido antes de entrar. El resultado de cada operación se refleja en tu saldo, y lo ves todos los días a las 19 h en la aplicación.',
     procesoFact1Value: 'Depositás',
     procesoFact1Label: 'en pesos, dólares o cripto: todo queda en tu cuenta en USD',
     procesoFact2Value: 'Operamos',
@@ -47,7 +47,7 @@ const translations = {
     procesoFact3Value: 'Buscamos que tu capital en dólares crezca',
     inversionKicker: 'Inversión',
     inversionDesc:
-      'Abrís tu cuenta personal y depositás en ARS, USD, USDT, USDC o por transferencia internacional (SWIFT o IBAN): todo se acredita en USD. No hay permanencia mínima, así que tus ahorros buscan rentabilidad sin quedar atados.',
+      'Abrís tu cuenta personal y depositás en ARS, USD, USDT, USDC o por transferencia internacional (SWIFT o IBAN): todo se acredita en USD. No hay permanencia mínima, así que tu capital busca rentabilidad sin quedar atados.',
     inversionFact1Value: 'Sin mínimo',
     inversionFact1Label: 'de ingreso: empezás con el monto que elijas',
     inversionFact2Value: 'Sin costo',
@@ -56,7 +56,7 @@ const translations = {
     inversionFact3Label: 'es el plazo habitual para procesar un retiro, con su comprobante',
     transparenciaKicker: 'Transparencia',
     transparenciaDesc:
-      'Desde el contrato hasta cada retiro, cada paso tiene su respaldo. Así seguís tus ahorros y su rentabilidad sin tener que preguntar.',
+      'Desde el contrato hasta cada retiro, cada paso tiene su respaldo. Así seguís tu capital y su rentabilidad sin tener que preguntar.',
     transparenciaFact1Value: 'Contrato digital',
     transparenciaFact1Label: 'entre las partes, con firma electrónica',
     transparenciaFact2Value: 'Comprobantes',
@@ -199,7 +199,7 @@ const translations = {
     procesoHeadlineA: 'This is how ',
     procesoHeadlineB: 'your capital',
     procesoHeadlineC: ' works at Winbit',
-    inversionHeadlineA: 'Your savings in USD, ',
+    inversionHeadlineA: 'Your capital in USD, ',
     inversionHeadlineB: 'available',
     inversionHeadlineC: ' when you need them',
     transparenciaHeadlineA: 'Everything that happens to your capital is ',
@@ -212,7 +212,7 @@ const translations = {
     contactoHeadlineB: "we'll show you how it works",
     contactoDesc: 'On WhatsApp or by email. We reply within 24 business hours.',
     procesoDesc:
-      'You deposit your savings and they stay in your account, always in dollars. We manage them so they grow: one trade per session in futures contracts on the Chicago market (CME), with the risk defined before entering. The result of each trade is reflected in your capital, and you see it every day at 7 p.m. (UTC-3) in the app.',
+      'You deposit your capital and it stays in your account, always in dollars. We manage it so it grows: one trade per session in futures contracts on the Chicago market (CME), with the risk defined before entering. The result of each trade is reflected in your balance, and you see it every day at 7 p.m. (UTC-3) in the app.',
     procesoFact1Value: 'You deposit',
     procesoFact1Label: 'in pesos, dollars or crypto: everything is held in your account in USD',
     procesoFact2Value: 'We trade',
@@ -220,7 +220,7 @@ const translations = {
     procesoFact3Value: 'We aim to grow your capital in dollars',
     inversionKicker: 'Investment',
     inversionDesc:
-      'Open your personal account and deposit in ARS, USD, USDT, USDC or by international transfer (SWIFT or IBAN): everything is credited in USD. There is no minimum holding period, so your savings seek returns without being locked in.',
+      'Open your personal account and deposit in ARS, USD, USDT, USDC or by international transfer (SWIFT or IBAN): everything is credited in USD. There is no minimum holding period, so your capital seeks returns without being locked in.',
     inversionFact1Value: 'No minimum',
     inversionFact1Label: 'to get started: begin with the amount you choose',
     inversionFact2Value: 'No cost',
@@ -229,7 +229,7 @@ const translations = {
     inversionFact3Label: 'business hours: the usual time to process a withdrawal, with its receipt',
     transparenciaKicker: 'Transparency',
     transparenciaDesc:
-      'From the contract to every withdrawal, each step is backed by documentation. So you can follow your savings and their returns without having to ask.',
+      'From the contract to every withdrawal, each step is backed by documentation. So you can follow your capital and its returns without having to ask.',
     transparenciaFact1Value: 'Digital contract',
     transparenciaFact1Label: 'between the parties, with electronic signature',
     transparenciaFact2Value: 'Receipts',
