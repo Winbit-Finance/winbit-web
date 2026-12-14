@@ -1486,9 +1486,12 @@ img {
   opacity: 0.9;
 }
 
+/* En el celular, la imagen queda a la altura del logo y no pasa por debajo
+   del titular (Federico, 14/12). */
 @media (max-width: 767px) {
   #contacto::before {
-    width: min(200px, 55%);
+    width: min(150px, 40%);
+    height: 150px;
   }
 }
 
@@ -2242,6 +2245,14 @@ body.menu-open .header {
 .section-headline .hl {
   font-style: normal;
   white-space: nowrap;
+}
+
+/* En el celular la frase en verde puede pasar a dos líneas: si no, se sale de
+   la pantalla (Contacto, Federico 14/12). */
+@media (max-width: 767px) {
+  .section-headline .hl {
+    white-space: normal;
+  }
 }
 
 /* ==================== Entramado de marca ==================== */
